@@ -1,6 +1,6 @@
 # The Great Tumor
 
-**A conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals. Untested, and an open call to test it.**
+**A conjecture that the first multicellular eukaryote was an undifferentiated, heterotrophic aggregate of cells, with the 2.1-billion-year-old Francevillian biota as its candidate in the rock record. Untested, and an open call to test it.**
 
 Robert Donald Leonhard, J.D., LL.M.
 
@@ -12,53 +12,50 @@ Robert Donald Leonhard, J.D., LL.M.
 
 ## The conjecture in plain words
 
-This is Leonhard's conjecture about what the early history of bodies looked like. It starts from his [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture): that a body made of many eukaryotic cells cannot originate a major adaptation on its own, and that the new material is supplied by bacteria passed down with the egg.
+This is Leonhard's conjecture about the first body. It starts from his [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture): that a body made of many eukaryotic cells cannot originate a major adaptation on its own, and that the new material is supplied by bacteria passed down with the egg.
 
-If that is right, the history comes in three parts.
+If that is right, the first multicellular eukaryote should have been a body with no plan:
 
-**1. A body with no plan.** The first multicellular eukaryote was an undifferentiated aggregate of cells that did not photosynthesise. It became abundant, it did not diversify, and it went extinct. Leonhard calls it the Great Tumor. No fossil or biomarker has been identified as this lineage.
+- **an undifferentiated aggregate of cells that did not photosynthesise,**
+- **which did not diversify, and persisted that way until it went extinct,**
+- **and which was a major new food source for prokaryotes.**
 
-**2. Two break-offs.** Two lineages arose from it, each founded when a consortium of prokaryotes colonised a fragment of the aggregate. One lived on the sea floor in deeper water and absorbed its food. One lived in shallow water, acquired a cyanobacterial endosymbiont and gave rise to the algae.
+Leonhard calls it the Great Tumor.
 
-**3. Red algae.** Every animal lineage has been exposed to toxic red algae, and adapted to them or went extinct. One of those adaptations is sleep: bacteria inherited with the egg detected the light of the red algal spectrum and signalled the animal to stop moving and sink.
+**The candidate.** His main candidate in the rock record is the Francevillian biota of Gabon, about 2.1 billion years old: centimetre-sized colonial organisms found in black shale, some of which left trails that their discoverers compare to the migrating slug of a slime mould, an aggregate of amoeboid cells moving toward food. Whether these structures are fossils, and whether they are eukaryotes, is disputed.
+
+**The proof, if there is one, is chemical.** A lineage like this should be recognised by what it left in the rock.
 
 ## What the conjecture does not say
 
-- **It does not say any of this has been observed.** Every item is a prediction.
+- **It does not say any of this has been established.** The fossils were found and described by others. Reading them as the first multicellular eukaryote is the conjecture.
 - **It does not stand alone.** It depends on the Ghostwriter conjecture. The dependence runs one way: if this history is wrong, the Ghostwriter conjecture is untouched.
-- **It does not claim a fossil.** One set of 1.56-billion-year-old fossils is offered as a candidate for the sea-floor lineage, and the scientists who described them judge them most likely photosynthetic, which counts against that reading.
+- **It no longer covers red algae or sleep.** Those claims were in the first posting and have been moved to a paper of their own. They remain on the record in the [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
 
-## The claims
+## How the predictions land
 
-| | Claim | What is lacking or counts against it so far |
+Claude's reading of the claim against the published Francevillian record, offered for the author's response. Every row assumes the structures are fossils. Sources are in [the paper](the-great-tumor.md).
+
+| What the claim says | What the record shows | How it lands |
 |---|---|---|
-| 1 | Heterotrophic multicellularity came first, in a single undifferentiated lineage | Multicellularity is held to have arisen many times, separately |
-| 2 | That lineage did not diversify and went extinct | No fossil or biomarker identified |
-| 3 | It was a major new food source for prokaryotes, and their gene families for degrading it expanded | Not yet examined |
-| 4 | Two derived lineages, each founded by a prokaryotic consortium: one benthic and osmotrophic, one shallow-water and algal | The candidate fossils are judged most likely photosynthetic; probable red algae are reported from slightly older rocks |
-| 5 | Coral reefs occupy the sites where the first lineage was most abundant | No evidence yet |
-| 6 | Red algal pigments record an origin beneath organisms that absorbed red light | Absorption of red light by water is the standard explanation |
-| 7 | Every animal lineage was exposed to toxic red algae and adapted or went extinct | Two research groups read the candidate interval differently |
-| 8 | Red algal toxin release is induced by active animals | Not yet tested; a simple experiment |
-| 9 | Sleep originated as a bacterially signalled response to red algal light | Nightfall alone could explain a universal night signal |
-| 10 | Colour discrimination originated in prokaryotes; red came first in animals | Not yet tested against the gene tree of animal visual pigments |
-| 11 | Red algal dominance contributed to glaciation, which ended it | Held loosely; one study places the algal rise after the first glaciation |
+| Multicellular | Colonial organisms up to 12 cm; trails 170 mm long | **Agrees** |
+| Not photosynthetic | An organism that migrates to reach food | **Agrees**, for the trail-making form |
+| An aggregate of cells | Compared by its discoverers to aggregating amoeboid cells | **Agrees**, as an analogy |
+| Undifferentiated | Arsenic held in specialized compartments; coordinated growth | **Leans against** |
+| A eukaryote, and the first multicellular one | About 300 million years older than the oldest accepted eukaryote fossils | **Open.** The hardest point |
+| Did not diversify | Four body forms in one basin; no descendants identified | **Mixed** |
+| Went extinct | Gone after oxygen fell | **Agrees.** An ordinary cause is available |
+| A major food source for prokaryotes | Preserved because microbes consumed it and left pyrite | **Agrees, weakly** |
 
-Sources, and a list of the statements that still lack one, are in [the paper](the-great-tumor.md).
+## What needs testing
 
-## The test that can be run now
+**1. Protosteroids in the fossil beds.** Early eukaryotes that have since vanished left a chemical marker, protosteroids, in rocks from 1.64 billion years ago onward. If the Gabon organism was one of them, its beds should hold the same marker, richer in the layers with fossils than in those without. The Gabon shales are among the least heat-altered of their age. *Counts against the claim:* clean, well-preserved fossil layers with none. *A positive result would not settle it,* because some bacteria make protosteroids too.
 
-Claim 9 names a result that would count against it.
+**2. No new forms through the section.** If the lineage did not diversify, the forms at the top of the fossil-bearing interval should be the forms at the bottom. This can be read off collections that already exist.
 
-1. Measure the spectrum of light beneath a red seaweed in bright light.
-2. Expose a box jellyfish to that spectrum. Its eyes carry a single visual pigment peaking near 500 nm and it is colour-blind, so a response to red cannot come from its eyes.
-3. Repeat with animals raised germ-free, and again with their bacteria restored.
+**3. The prokaryotic response.** Gene families that prokaryotes use to degrade eukaryotic material should have expanded about 2.1 billion years ago. This needs only public genomes, though dating at that depth is very uncertain.
 
-**Supports the claim:** the animals go still under that light, the response is lost in germ-free animals, and it returns when the bacteria are restored.
-
-**Counts against it:** no response, or a response that persists in germ-free animals.
-
-Even a positive result would show only that bacteria mediate a red-light response in one living animal today. It would not show that sleep began that way.
+None of the three yet separates this conjecture from the standard reading of these fossils, as an early experiment in multicellularity ended by falling oxygen. That gap is stated in the paper and is open.
 
 ## How the paper is laid out
 
@@ -66,9 +63,9 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 
 ## How to help
 
-- **Run the red-light test**, or say why it cannot work as designed.
-- **Name a signature** that the first lineage would have left in the rock record. Without one, claims 1 and 2 cannot be checked.
-- **Check claim 3 against public genomes**: when did prokaryotic gene families for degrading eukaryotic extracellular material expand?
+- **Look for protosteroids in the Francevillian B shales**, or say why they could not have survived there.
+- **Check test 2** against existing collections.
+- **Say what would separate** a lineage that could not innovate from one that ran out of oxygen.
 - **Object.** Open an issue. Objections are published.
 
 ## What is in this repository
@@ -77,21 +74,19 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 the-great-tumor.md             the paper: each claim, the pushback, and the author's response
 README.md                      this page
 CITATION.cff                   citation metadata
-media/explainer-script.md      the words spoken in the explainer video
+media/explainer-script.md      narration script for the explainer video (first cut, being revised)
 media/explainer/               the files that build the video
 ```
 
-An explainer video is being prepared. Its [narration script](media/explainer-script.md) is already here.
-
-The premise is argued in a separate repository: [rdleonhard/ghostwriter-conjecture](https://github.com/rdleonhard/ghostwriter-conjecture). The claims were first put on the record there on 20 December 2026, in the [claims register](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
+The premise is argued in a separate repository: [rdleonhard/ghostwriter-conjecture](https://github.com/rdleonhard/ghostwriter-conjecture).
 
 ## How this was made
 
-The conjecture and every claim in it are the author's. Claude (Anthropic) wrote the sections headed "Claude's pushback", proposed the tests marked † in the paper, checked the citations against PubMed, and assembled the paper from the author's claims register under his direction, which is why it appears in the commit history.
+The conjecture and every claim in it are the author's, as is the choice of the Francevillian biota as its candidate. Claude (Anthropic) wrote the sections headed "Claude's pushback", the summaries of published work and the table above, proposed the tests marked † in the paper, checked the citations against PubMed, and assembled the paper under the author's direction, which is why it appears in the commit history.
 
 ## Cite
 
-Leonhard, R. D. (2026). *The Great Tumor: a conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals.* Working draft, 20 December 2026. https://github.com/rdleonhard/great-tumor
+Leonhard, R. D. (2026). *The Great Tumor: a conjecture that the first multicellular eukaryote was an undifferentiated, heterotrophic aggregate of cells.* Working draft, 20 December 2026. https://github.com/rdleonhard/great-tumor
 
 ## Author
 

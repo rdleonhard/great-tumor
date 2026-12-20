@@ -1,6 +1,6 @@
 # The Great Tumor
 
-## A conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals
+## A conjecture that the first multicellular eukaryote was an undifferentiated, heterotrophic aggregate of cells, with the 2.1-billion-year-old Francevillian biota as its candidate in the rock record
 
 20 December 2026 · Robert Donald Leonhard, J.D., LL.M.
 
@@ -10,17 +10,19 @@
 
 > **How each section is laid out.** My view comes first. Then pushback from Claude, Anthropic's AI model, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
 
+> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They belong in a paper of their own, and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 6, as consequences and not as part of the claim.
+
 ---
 
 ## 1. The premise this rests on
 
 A multicellular eukaryote cannot originate a major adaptation on its own. Heritable novelty in multicellular eukaryotes is supplied by prokaryotes that are transmitted vertically with the host germline. I call the prokaryote that does this the editor.
 
-That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, in [its own paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md) and is not re-argued here. This paper asks a different question: if that conjecture is true, what did the early history of multicellular life look like, and what should it have left behind?
+That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, in [its own paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md) and is not re-argued here. This paper asks a different question: if that conjecture is true, what did the first multicellular eukaryote look like, and what should it have left behind?
 
 ---
 
-## 2. The first multicellular eukaryote
+## 2. The claim
 
 ### Leonhard's view
 
@@ -28,11 +30,13 @@ That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, 
 
 **That first lineage did not diversify.** It persisted as an undifferentiated aggregate until it went extinct.
 
-*What I lack:* no fossil or biomarker has been identified as this lineage.
+**It was a major new food source for prokaryotes.**
 
 ### Claude's pushback
 
-The published picture is that multicellularity arose many times, separately, each time from a different single-celled relative ([Rokas 2008](https://doi.org/10.1146/annurev.genet.42.110807.091513)). A single first lineage that others broke away from has to explain why animals, fungi and the several groups of algae each sit closer to different single-celled relatives than to each other. Separately, the second claim cannot fail as written: a lineage that left no fossil and no chemical trace cannot be shown to be absent. It needs a signature someone could go and look for. One candidate difficulty: the molecular fossil record shows a marine biosphere dominated by bacteria until eukaryotic steroids become abundant somewhere between about 780 and 650 million years ago, the date depending on the study ([Zumberge et al. 2020](https://doi.org/10.1111/gbi.12378); [Brocks et al. 2017](https://doi.org/10.1038/nature23457)). An abundant eukaryotic lineage before then would be expected to leave steroids behind, unless it did not make them.
+Two things I said against this in the first posting need correcting, both in the author's favour. I wrote that an abundant early eukaryote should have left steroids in rocks that show none. That was out of date. Sterane-free rocks from about 1,640 to 800 million years ago turn out to hold abundant protosteroids, earlier products of the same chemical pathway, which their discoverers attribute to bacteria and to stem-group eukaryotes that have since vanished ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). So a lost world of early eukaryote-grade life is now part of the mainstream record. I also set the repeated, separate origins of multicellularity ([Rokas 2008](https://doi.org/10.1146/annurev.genet.42.110807.091513)) against a single first lineage. With the derived lineages moved out of the claim, that objection no longer touches it: some lineage was first, whatever came after.
+
+What remains is that the three statements above, as written, name no observation that would count against them. Sections 3 to 5 are where the claim meets evidence.
 
 ### Leonhard's response
 
@@ -40,17 +44,31 @@ The published picture is that multicellularity arose many times, separately, eac
 
 ---
 
-## 3. A new food source for prokaryotes
+## 3. The candidate in the rock record
 
 ### Leonhard's view
 
-**The first lineage was a major new food source for prokaryotes.**
+**My main candidate in the rock record is the Francevillian biota of Gabon, about 2.1 billion years old.** The claim has to be proved, if it can be, from the chemical signals this lineage left behind.
 
-*Prediction:* prokaryotic gene families for degrading eukaryotic extracellular material and exudates expanded when this lineage became abundant.
+### What has been published about it
+
+*This summary is Claude's, from the papers cited. Each sentence reports what its source says.*
+
+- **What was found.** Centimetre-sized structures, up to 12 cm, in black shales of the Francevillian B Formation, described as "large colonial organisms" whose growth patterns suggest "cell-to-cell signalling and coordinated responses" ([El Albani et al. 2010](https://doi.org/10.1038/nature09166)). Later collecting added lobate, elongated, rod-shaped and disc-shaped forms ([El Albani et al. 2014](https://doi.org/10.1371/journal.pone.0099438)).
+- **How it fed.** String-shaped structures up to 170 mm long are read as the trail of "a multicellular or syncytial organism able to migrate laterally and vertically to reach food resources", with the migrating slug of cellular slime moulds, formed by amoeboid cells that aggregate when starved, offered as a possible modern analogue ([El Albani et al. 2019](https://doi.org/10.1073/pnas.1815721116)). The fossils lie close to microbial mats, which the authors suggest served as oxygen sources and "grazing grounds" ([Aubineau et al. 2018](https://doi.org/10.1111/gbi.12296)).
+- **The setting.** An oxygenated shallow sea in the aftermath of the first rise of atmospheric oxygen. The rocks are unusually little altered by heat ([El Albani et al. 2014](https://doi.org/10.1371/journal.pone.0099438)).
+- **What happened next.** Oxygen then fell to low levels, a state that "may have persisted for 200 million years" ([Canfield et al. 2013](https://doi.org/10.1073/pnas.1315570110); [Kipp et al. 2017](https://doi.org/10.1073/pnas.1615867114)). The discoverers write that it "remains uncertain whether the amoeboidlike organisms represent a failed experiment or a prelude to subsequent evolutionary innovations" ([El Albani et al. 2019](https://doi.org/10.1073/pnas.1815721116)).
+- **The dispute.** Whether these are fossils at all has been contested, chiefly on the ground that they could be inorganic pyrite concretions, and the question "continues to be debated" in the discoverers' own words ([El Khoury et al. 2025a](https://doi.org/10.1038/s41598-025-04512-4)). The same group now places them "among the earliest complex eukaryotes" ([El Khoury et al. 2025b](https://doi.org/10.1038/s41467-025-59760-9)).
 
 ### Claude's pushback
 
-This is the most checkable claim in the first half, and it needs only public genomes. Two limits. Dating the expansion of a bacterial gene family to a window in deep time carries very wide error. And the ordinary account predicts the same expansion whenever eukaryotic biomass rose, for whatever reason, so a positive result would not distinguish this history from the standard one. To count, the prediction has to name a date the standard account does not expect.
+This is a better candidate than the one in the first posting, and the fit with the author's claim on feeding is closer than I expected: the discoverers themselves reach for an aggregate of amoeboid cells that moves toward food. Three difficulties stand.
+
+*Whether it is a eukaryote.* The 2014 paper gives the oldest accepted eukaryote fossils as about 1.75 to 1.8 billion years old, three hundred million years younger than the Gabon beds, and published estimates for the last common ancestor of living eukaryotes range from about 1.0 to 1.9 billion years ([Eme et al. 2014](https://doi.org/10.1101/cshperspect.a016139)). On those dates the Gabon organisms could at most be stem-group eukaryotes, from before that ancestor. The eukaryote reading currently rests on the discovering group.
+
+*Whether it is undifferentiated.* The same group reports arsenic "actively sequestered in specialized compartments in their bodies" ([El Khoury et al. 2025b](https://doi.org/10.1038/s41467-025-59760-9)), coordinated growth, and several distinct body forms. Each of those is a step away from an undifferentiated mass.
+
+*Whether its end needs explaining.* The biota disappears as oxygen falls. The ordinary account has a cause ready, and it is the environment. The author's account says the lineage could not innovate. Both predict the same thing in the rocks, a lineage that appears, does not lead anywhere, and is gone. To count for this conjecture, the record has to show something the oxygen account does not predict.
 
 ### Leonhard's response
 
@@ -58,21 +76,75 @@ This is the most checkable claim in the first half, and it needs only public gen
 
 ---
 
-## 4. Two derived lineages
+## 4. How the predictions land
+
+*This table is Claude's reading of the claim in section 2 against the Francevillian record in section 3. It is offered for the author's response and is not a finding. Every row assumes the structures are fossils, which is disputed.*
+
+| What the claim says | What the Francevillian record shows | How it lands |
+|---|---|---|
+| Multicellular | Colonial organisms up to 12 cm with coordinated growth (2010); trails 170 mm long from a multicellular or syncytial organism (2019) | **Agrees** |
+| Not photosynthetic | An organism that migrates to reach food, compared to a slime-mould slug (2019); mats as grazing grounds (2018) | **Agrees**, for the trail-making form. This is the authors' inference from shape, not a chemical measurement |
+| An aggregate of cells | The analogue offered is amoeboid cells aggregating (2019) | **Agrees**, as an analogy |
+| Undifferentiated | Arsenic held in specialized compartments (2025b); coordinated responses (2010) | **Leans against** |
+| A eukaryote, and the first multicellular one | The discoverers say eukaryote (2025b) and say it is debated (2025a). Older than the oldest accepted eukaryote fossils by about 300 million years (2014) | **Open.** This is the hardest point |
+| Did not diversify | Lobate, elongated, rod-shaped and disc-shaped forms in one basin (2014). No descendants identified | **Mixed.** Several forms, and no sign of anything further |
+| Went extinct | Gone after oxygen fell (Canfield 2013; Kipp 2017). "A failed experiment or a prelude", uncertain (2019) | **Agrees with the record.** An ordinary cause is available |
+| A major food source for prokaryotes | The fossils exist because sulfate-reducing microbes consumed their organic matter and left pyrite in its place (2025a) | **Agrees, weakly.** Every carcass is eaten. The claim needs the stronger test in section 5 |
+
+Five rows agree, two of them only weakly or with an ordinary explanation available. One leans against, one is mixed and one is open. The open row decides the most.
+
+---
+
+## 5. The chemical signals
+
+### Leonhard's view
+
+**The proof, if there is one, is chemical.** A lineage like this should be recognised by what it left in the rock, not only by its shape.
+
+### What has been measured so far
+
+*Claude's summary, from the papers cited.*
+
+- **Sulfur isotopes and pyrite texture.** Measured grain by grain, the fossils differ from the inorganic concretions lying in the same beds, and vary within a single specimen, which the authors read as a body "compositionally more complex" than the material that formed the concretions ([El Khoury et al. 2025a](https://doi.org/10.1038/s41598-025-04512-4); [El Albani et al. 2014](https://doi.org/10.1371/journal.pone.0099438)).
+- **Arsenic.** Concentrated in the pyrite nuclei of the fossils in a pattern "distinct from abiotic concretions but similar to some seen in later eumetazoans" ([El Khoury et al. 2025b](https://doi.org/10.1038/s41467-025-59760-9)).
+- **Carbon isotopes of the surrounding mats.** Values the authors attribute to several carbon pathways, "including heterotrophic recycling" of photosynthetic carbon ([Aubineau et al. 2018](https://doi.org/10.1111/gbi.12296)).
+- **Steroids.** I found no report of steroids, of either kind, from the fossil beds. *This rests on the abstracts and the open-access papers I could read, and I could not read the full text of the 2010 paper. Treat it as unverified.*
+
+### The tests
+
+**Test 1†. Protosteroids in the fossil beds.** If the organism was a eukaryote older than the last common ancestor of living ones, it should have made the early-pathway steroids that mark such organisms in younger rocks ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). The Gabon shales are among the least heat-altered of their age, so the molecules had a chance of surviving. *Prediction:* protosteroids are present in the fossil-bearing layers and richer there than in layers without fossils, and the steranes of modern eukaryotes are absent. *Counts against it:* clean, well-preserved fossil layers with no protosteroids. *A positive result would not show* that the fossils made them, since some bacteria make protosteroids too.
+
+**Test 2†. No new forms through the section.** If the lineage did not diversify, the forms at the top of the fossil-bearing interval should be the forms at the bottom. *Counts against it:* forms that appear partway up and are absent below, in beds where preservation is equally good.
+
+**Test 3. The prokaryotic response.** *Prediction, from my claims register:* prokaryotic gene families for degrading eukaryotic extracellular material and exudates expanded when this lineage became abundant. With the candidate named, the date to look for is about 2.1 billion years ago.
+
+### Claude's pushback
+
+Test 1 is the one worth an organic geochemist's time. It is lopsided, as stated: absence would hurt the claim more than presence would help it. Test 2 can be read off collections that already exist, but a short-lived biota may show no change for ordinary reasons, so a pass means little. Test 3 asks molecular dating for more than it can give; error bars on bacterial gene-family ages at two billion years are hundreds of millions of years wide, and the ordinary account also expects bacteria to respond to any new food.
+
+None of the three separates this conjecture from the standard reading of these fossils as an early experiment in multicellularity ended by falling oxygen. They test whether the Gabon organism fits the description in section 2. They do not test why it stopped. The author's premise supplies a reason, the absence of an editor, and nothing above reaches it. One place to look: the living analogue the discoverers chose, the social amoeba, includes strains that carry bacteria through the spore stage and seed them at the new site ([Brock et al. 2011](https://doi.org/10.1038/nature09668)). That is an aggregate of cells with inherited bacteria, in the laboratory today. Whether such strains differ from bacteria-free ones in how they evolve is a question the premise makes a prediction about and the fossils cannot.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 6. What follows if the claim holds
+
+*These are consequences I draw from the claim. They are not argued here.*
 
 ### Leonhard's view
 
 **Two derived lineages arose from the first, each founded by a prokaryotic consortium that colonised a fragment of the aggregate.** One was benthic, lived in deeper water and fed by osmotrophy. One lived in shallow water and acquired a cyanobacterial endosymbiont, giving rise to the algae.
 
-*A change from my journal entry of 19 December 2026.* In that entry I treated the first multicellular eukaryote and the first alga as one lineage. I now treat them as two. The algae are a derived lineage with their own symbionts and their own history.
+*Candidate fossils for the benthic lineage†:* the decimetre-scale blades of the 1,560-million-year-old Gaoyuzhuang Formation ([Zhu et al. 2016](https://doi.org/10.1038/ncomms11500)). *Counts against it so far:* the authors judge those fossils most likely photosynthetic, while allowing an osmotrophic alternative.
 
-*Candidate fossils for the benthic lineage†:* the decimetre-scale blades of the 1,560-million-year-old Gaoyuzhuang Formation ([Zhu et al. 2016](https://doi.org/10.1038/ncomms11500)).
-
-*Counts against it so far:* the authors judge those fossils most likely photosynthetic, while allowing an osmotrophic alternative.
+**Coral reefs occupy the sites where this first lineage was most abundant.** *What I lack:* any evidence yet.
 
 ### Claude's pushback
 
-Fossils interpreted as probable red algae are reported from rocks about 1.6 billion years old ([Bengtson et al. 2017](https://doi.org/10.1371/journal.pbio.2000735)), slightly older than the Gaoyuzhuang blades. If both readings hold, the algal branch and the candidate benthic branch already existed side by side by then, which pushes the first lineage, and the break-up, back before 1.6 billion years with no fossil yet in hand for either. Also, the cyanobacterial partner is generally held to have been taken up by a single cell, not by a fragment of a larger aggregate. I state that from general knowledge and have not pinned it to a source here.
+Naming the Gabon biota fixes a date, and the date opens a gap. The next multicellular eukaryotes in the record are filaments about 1.63 billion years old, read as likely photosynthetic ([Miao et al. 2024](https://doi.org/10.1126/sciadv.adk3208)), then probable red algae at about 1.6 billion ([Bengtson et al. 2017](https://doi.org/10.1371/journal.pbio.2000735)) and the Gaoyuzhuang blades at 1.56 billion. That is some 450 million years after Gabon, across an interval of low oxygen. For the two lineages to descend from the first, it has to have survived that interval somewhere, and nothing yet shows that it did. The 2010 paper mentions a coiled fossil about two billion years old, *Grypania*, that "may have been eukaryotic"; it is the obvious place to start. On coral reefs, the first posting's objection stands: continents have moved and reefs are young, so "site" needs defining before it can be tested. I state that geology from general knowledge.
 
 ### Leonhard's response
 
@@ -80,129 +152,9 @@ Fossils interpreted as probable red algae are reported from rocks about 1.6 bill
 
 ---
 
-## 5. Where the first lineage was most abundant
+## 7. What would count against the whole
 
-### Leonhard's view
-
-**Coral reefs occupy the sites where this first lineage was most abundant.**
-
-*What I lack:* any evidence yet.
-
-### Claude's pushback
-
-"Site" needs a definition before this can be tested. Continents have moved a long way since the Proterozoic and modern reefs are geologically young structures, so the same map location is not available as a test. A version that could be checked would name a setting, such as a depth range, water chemistry or latitude band, and predict that the first lineage's signature, once one is defined in section 2, turns up in ancient rocks from that setting. I state the geology from general knowledge.
-
-### Leonhard's response
-
-*[Not yet written.]*
-
----
-
-## 6. Why red algae are red
-
-### Leonhard's view
-
-**Red algal pigmentation records where the lineage originated.** Red algae arose beneath organisms that absorbed red light, and their pigments are adapted to the remaining wavelengths.
-
-### Claude's pushback
-
-The standard explanation needs no overlying organism: water itself absorbs red light within the first metres, so anything photosynthesising at depth is left with blue and green, which is what red algal pigments collect. To count as evidence for this history, the claim needs a feature of the pigments that absorption by water alone does not predict. I state the optics from general knowledge and have not pinned it to a source here.
-
-### Leonhard's response
-
-*[Not yet written.]*
-
----
-
-## 7. Universal exposure to red algae
-
-### Leonhard's view
-
-**Every animal lineage has been exposed to toxic red algae, and adapted to them or went extinct.** This prediction is required. Many early animal innovations are responses to that exposure. If an animal lineage is shown never to have been exposed, the claim fails.
-
-*Candidate interval†:* about 780 to 717 million years ago, where one study interprets sterane biomarkers as a rise of red algae ([Zumberge et al. 2020](https://doi.org/10.1111/gbi.12378)).
-
-*Counts against it so far:* another group interprets the same interval as dominated by bacteria ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). Coral larvae today settle preferentially on red coralline algae ([Tebben et al. 2015](https://doi.org/10.1038/srep10803)). I have no evidence yet linking any animal skeleton or spine to red algae.
-
-**Red algal toxin release is induced by cues from active animals.**
-
-*Test†:* measure halogenated metabolite release from a red macroalga with and without an active animal beneath it.
-
-### Claude's pushback
-
-The failure condition for the first claim is one the rock record cannot deliver: nobody can show that a lineage went seven hundred million years without meeting a red alga. As written the claim is safe from the evidence, which is a weakness, not a strength. The losable part is its consequences: a named innovation, in a named lineage, with a stated reason it must be a response to red algae and a result that would show it is not. Section 8 is the one place the paper does this. The induced-release test is a clean experiment and can be run as stated; it tests present-day behaviour of the alga and says nothing about the Tonian.
-
-### Leonhard's response
-
-*[Not yet written.]*
-
----
-
-## 8. Sleep
-
-### Leonhard's view
-
-**Behavioural quiescence in animals originated as a response to red algae.** Vertically transmitted bacteria detected light of the red algal spectrum and signalled the host to stop moving and sink. Melatonin is that signal, and sleep descends from this response.
-
-*Prediction:* light matching the spectrum transmitted or emitted by red algae induces quiescence and raises melatonin in marine invertebrates.
-
-*Test†:* measure the spectrum beneath a red macroalga in bright light. Expose a cnidarian that has no long-wavelength photoreceptor and no algal endosymbionts to that spectrum. Box jellyfish eyes carry a single opsin peaking near 500 nm and are colour-blind ([Coates et al. 2006](https://doi.org/10.1242/jeb.02431); [Garm et al. 2007](https://doi.org/10.1007/s00359-007-0211-4)), so a response to red cannot come from the eyes. Repeat with germ-free animals, then with the microbiota restored.
-
-*Result that supports the claim:* quiescence under the red algal spectrum that is lost in germ-free animals and returns when the microbiota is restored.
-
-*Results that count against it:* no response to the spectrum, or a response that persists in germ-free animals.
-
-*Background:* melatonin promotes a sleep-like state in *Hydra* ([Kanaya et al. 2020](https://doi.org/10.1126/sciadv.abb9415)), arrests the swimming cilia of annelid larvae at night ([Tosches et al. 2014](https://doi.org/10.1016/j.cell.2014.07.042)) and induces dormant cysts in a dinoflagellate ([Balzer & Hardeland 1991](https://doi.org/10.1126/science.1876838)). A non-photosynthetic bacterium uses a bacteriophytochrome that senses red and far-red light as an anticipatory stress cue ([Hatfield et al. 2023](https://doi.org/10.1073/pnas.2309632120)).
-
-*Counts against it so far:* melatonin tracks darkness in every organism tested, and nightfall alone could explain a universal night signal. In one human trial red light before sleep raised alertness ([Pan et al. 2023](https://doi.org/10.3389/fpsyt.2023.1200350)). A smaller trial found that red light raised serum melatonin ([Zhao et al. 2012](https://doi.org/10.4085/1062-6050-47.6.08)).
-
-### Claude's pushback
-
-This is the strongest section, because it names a result that would count against it. Three limits on what a positive result would show. It would show that microbes mediate a red-light response in one living animal today, not that sleep began that way. Germ-free animals are often unwell in ways that change behaviour, so the restored-microbiota arm carries the whole comparison and needs a control in which unrelated bacteria are returned. And the published proposal for where melatonin synthesis came from traces it to the ancestors of mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)), which Leonhard has ruled do not count as the editor; the claim here needs a later, separate bacterial source.
-
-### Leonhard's response
-
-*[Not yet written.]*
-
----
-
-## 9. Colour discrimination
-
-### Leonhard's view
-
-**Colour discrimination originated in prokaryotes and was later acquired by animals.** Long-wavelength (red) discrimination was the first colour discrimination in animals.
-
-*Background:* a single cyanobacterial cell focuses light as a lens and steers by the image ([Schuergers et al. 2016](https://doi.org/10.7554/eLife.12620)). A deep-sea dragonfish extends its red sensitivity with derivatives of bacteriochlorophyll in its retina ([Douglas et al. 1999](https://doi.org/10.1016/s0042-6989(98)00332-0)).
-
-### Claude's pushback
-
-Neither background paper bears on what came first. The cyanobacterium senses the direction of light, which is not telling colours apart, and the dragonfish is a late deep-sea specialist. The second sentence, though, is a prediction that a gene tree can decide: if the earliest split among animal visual pigments is not the long-wavelength one, it fails. Animal visual pigments are generally held to be an animal gene family unrelated to the light-driven pumps of microbes; I state that from general knowledge and have not pinned it to a source here, and it is the fact this claim has to get past.
-
-### Leonhard's response
-
-*[Not yet written.]*
-
----
-
-## 10. Glaciation
-
-### Leonhard's view
-
-**Red algal dominance contributed to glaciation, and glaciation ended that dominance.** I hold this one loosely. The geology is not my subject.
-
-### Claude's pushback
-
-The one study cited here on timing has the order reversed for algae as a whole: it places their rise between the two great glaciations, 659 to 645 million years ago, and attributes it to nutrients released as the first one ended ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). On that reading ice came first and helped the algae, where this claim has algae first and ice ending them. Since the author holds it loosely and nothing else in the paper rests on it, it could be dropped without loss.
-
-### Leonhard's response
-
-*[Not yet written.]*
-
----
-
-## 11. What would count against the whole
-
-*[Not yet written. Candidates drawn from the sections above, for the author's decision: the red-light test in section 8 giving no response, or a response that persists in germ-free animals; a gene tree for animal visual pigments in which long-wavelength sensitivity is not the earliest branch; the Ghostwriter conjecture failing one of its own stated tests.]*
+*[Not yet written. Candidates drawn from the sections above, for the author's decision: the Gabon structures shown to be inorganic; clean fossil layers with no protosteroids; the Gabon organism shown to have differentiated tissues; the Ghostwriter conjecture failing one of its own stated tests.]*
 
 ---
 
@@ -214,41 +166,34 @@ I use these terms in my own notes. I record them here with the date, 20 December
 |---|---|
 | OG (original goo) | The first multicellular eukaryote, as in section 2 |
 | Great Tumor | That lineage at its greatest extent |
-| Great Flourishing | The prokaryotic radiation in section 3 |
-| Jelly Trees | The benthic osmotrophic lineage in section 4 |
-| The Red | Red algae together with their associated prokaryotes |
-| Red Dread | The period of universal exposure in section 7 |
+| Great Flourishing | The prokaryotic response in section 5, test 3 |
+| Jelly Trees | The benthic osmotrophic lineage in section 6 |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |
 
 ## Stated from general knowledge, not yet sourced
 
-- Animals, fungi and the groups of algae each have different closest single-celled relatives (section 2; the cited review supports repeated origins in general).
-- The cyanobacterial partner that became the chloroplast was taken up by a single cell (section 4).
-- Continental movement and the youth of modern reef structures (section 5).
-- Water absorbs red light within the first metres, leaving blue and green at depth (section 6).
-- Animal visual pigments are unrelated to microbial light-driven pumps (section 9).
+- Continental movement and the youth of modern reef structures (section 6).
+- That the criticism of the Gabon structures as pyrite concretions originated with named critics. I have it only from the discoverers' replies and have not read the critics' own papers.
 
 ## How this was made
 
-The claims are the author's. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", proposed the tests marked †, and assembled this draft from the author's [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). Every DOI linked above was confirmed to resolve in PubMed on 20 December 2026.
+The claims are the author's. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", the two summaries of published work and the table in section 4, proposed the tests marked †, and assembled this draft from the author's [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md) and his direction to build the paper on the Francevillian biota. Every source linked above was checked in PubMed on 20 December 2026; quotations are from the abstracts or the open-access full texts.
 
 ## References
 
-- Balzer I, Hardeland R (1991). *Science*. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
+- Aubineau J et al. (2018). *Geobiology*. [10.1111/gbi.12296](https://doi.org/10.1111/gbi.12296)
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
-- Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
-- Coates MM et al. (2006). *Journal of Experimental Biology*. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
-- Douglas RH et al. (1999). *Vision Research*. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
-- Garm A et al. (2007). *Journal of Comparative Physiology A*. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
-- Hatfield BM et al. (2023). *PNAS*. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
-- Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
-- Pan R et al. (2023). *Frontiers in Psychiatry*. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
+- Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). *Nature* 469: 393–396. [10.1038/nature09668](https://doi.org/10.1038/nature09668)
+- Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
+- Canfield DE et al. (2013). *PNAS*. [10.1073/pnas.1315570110](https://doi.org/10.1073/pnas.1315570110)
+- El Albani A et al. (2010). *Nature*. [10.1038/nature09166](https://doi.org/10.1038/nature09166)
+- El Albani A et al. (2014). *PLoS ONE*. [10.1371/journal.pone.0099438](https://doi.org/10.1371/journal.pone.0099438)
+- El Albani A et al. (2019). *PNAS*. [10.1073/pnas.1815721116](https://doi.org/10.1073/pnas.1815721116)
+- El Khoury A et al. (2025a). *Scientific Reports*. [10.1038/s41598-025-04512-4](https://doi.org/10.1038/s41598-025-04512-4)
+- El Khoury A et al. (2025b). *Nature Communications*. [10.1038/s41467-025-59760-9](https://doi.org/10.1038/s41467-025-59760-9)
+- Eme L, Sharpe SC, Brown MW, Roger AJ (2014). *Cold Spring Harbor Perspectives in Biology* 6(8). [10.1101/cshperspect.a016139](https://doi.org/10.1101/cshperspect.a016139)
+- Kipp MA et al. (2017). *PNAS*. [10.1073/pnas.1615867114](https://doi.org/10.1073/pnas.1615867114)
+- Miao L et al. (2024). *Science Advances*. [10.1126/sciadv.adk3208](https://doi.org/10.1126/sciadv.adk3208)
 - Rokas A (2008). *Annual Review of Genetics* 42: 235–251. [10.1146/annurev.genet.42.110807.091513](https://doi.org/10.1146/annurev.genet.42.110807.091513)
-- Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
-- Tan DX et al. (2013). *Journal of Pineal Research*. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
-- Tebben J et al. (2015). *Scientific Reports*. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
-- Tosches MA et al. (2014). *Cell*. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
-- Zhao J et al. (2012). *Journal of Athletic Training*. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
 - Zhu S et al. (2016). *Nature Communications* 7: 11500. [10.1038/ncomms11500](https://doi.org/10.1038/ncomms11500)
-- Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

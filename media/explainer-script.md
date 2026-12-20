@@ -1,5 +1,7 @@
 # Explainer video: narration script
 
+> **Being revised.** This script was written for the first posting of the paper, which included the red algae and sleep claims. Those have moved to a paper of their own, and the video is being recut to match. The script below is kept as the record of the first cut.
+
 The words spoken in the explainer video for *The Great Tumor*, with the time each scene starts. The narration is a synthetic voice. The video states the conjecture and one test of it; it reports no result, because there is none.
 
 The video is built from the files in [`explainer/`](explainer/): `script.py` holds these lines, `make_audio.py` records them, and `render.py` draws the animation.

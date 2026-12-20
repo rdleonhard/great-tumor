@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this paper, please cite it as below."
-title: "The Great Tumor: A conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals"
+title: "The Great Tumor: A conjecture that the first multicellular eukaryote was an undifferentiated, heterotrophic aggregate of cells, with the Francevillian biota as its candidate in the rock record"
 type: dataset
 authors:
   - family-names: Leonhard
@@ -8,19 +8,19 @@ authors:
 date-released: 2026-12-20
 url: "https://github.com/rdleonhard/great-tumor"
 repository-code: "https://github.com/rdleonhard/great-tumor"
-abstract: "A working paper stating an untested conjecture about early multicellular life, as a companion to the Ghostwriter conjecture: that the first multicellular eukaryote was an undifferentiated heterotrophic aggregate that did not diversify; that two lineages derived from it, each founded by a prokaryotic consortium; and that red algae were a universal selective pressure on animals, with behavioural quiescence originating as a bacterially signalled response to them. Each claim is printed with an objection beside it and a test where one exists."
+abstract: "A working paper stating an untested conjecture about the first multicellular eukaryote, as a companion to the Ghostwriter conjecture: that it was an undifferentiated heterotrophic aggregate of cells that did not diversify and went extinct. It names the 2.1-billion-year-old Francevillian biota of Gabon as the candidate in the rock record, sets the claim against what has been published about those fossils, and proposes chemical tests. Each claim is printed with an objection beside it."
 keywords:
   - evolutionary biology
   - multicellularity
   - symbiosis
-  - red algae
-  - sleep
-  - Proterozoic
+  - Francevillian biota
+  - biomarkers
+  - Paleoproterozoic
   - conjecture
   - open science
 preferred-citation:
   type: unpublished
-  title: "The Great Tumor: A conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals"
+  title: "The Great Tumor: A conjecture that the first multicellular eukaryote was an undifferentiated, heterotrophic aggregate of cells, with the Francevillian biota as its candidate in the rock record"
   authors:
     - family-names: Leonhard
       given-names: Robert Donald
