@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "The Great Tumor: A conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals"
+type: dataset
+authors:
+  - family-names: Leonhard
+    given-names: Robert Donald
+date-released: 2026-12-20
+url: "https://github.com/rdleonhard/great-tumor"
+repository-code: "https://github.com/rdleonhard/great-tumor"
+abstract: "A working paper stating an untested conjecture about early multicellular life, as a companion to the Ghostwriter conjecture: that the first multicellular eukaryote was an undifferentiated heterotrophic aggregate that did not diversify; that two lineages derived from it, each founded by a prokaryotic consortium; and that red algae were a universal selective pressure on animals, with behavioural quiescence originating as a bacterially signalled response to them. Each claim is printed with an objection beside it and a test where one exists."
+keywords:
+  - evolutionary biology
+  - multicellularity
+  - symbiosis
+  - red algae
+  - sleep
+  - Proterozoic
+  - conjecture
+  - open science
+preferred-citation:
+  type: unpublished
+  title: "The Great Tumor: A conjecture about the first multicellular eukaryote, the two lineages derived from it, and red algae as a universal selective pressure on animals"
+  authors:
+    - family-names: Leonhard
+      given-names: Robert Donald
+  year: 2026
+  month: 12
+  url: "https://github.com/rdleonhard/great-tumor"
+  notes: "Working draft, 20 December 2026"
