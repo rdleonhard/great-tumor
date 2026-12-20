@@ -192,7 +192,7 @@ The difficulty is that the fern's arsenic works against something eating it. A p
 
 **Coral reefs occupy the sites where this first lineage was most abundant.** *What I lack:* any evidence yet.
 
-**Added 20 December 2026, as speculation. How it ended, and what is left of it.** The first lineage had no predators, but many specialists lived on its waste. Red algae then consumed it entirely, to the point that the red algae themselves began to decline. I call this the Red Death. A good contender for the remains of the first lineage is the coral reef: after the extinction, the ecosystem adapted to feed on what was left, and the solid waste of that feeding gave the reef its skeleton. This is set out, with Claude's pushback, in section 7 of [The Red Dread](https://github.com/rdleonhard/red-dread/blob/main/the-red-dread.md).
+**Added 20 December 2026, as speculation. How it ended, and what is left of it.** The first lineage had no predators, but many specialists lived on its waste. Red algae then consumed it entirely, to the point that the red algae themselves began to decline. This is part of what I call the Red Dread. A good contender for the remains of the first lineage is the coral reef: after the extinction, the ecosystem adapted to feed on what was left, and the solid waste of that feeding gave the reef its skeleton. This is set out, with Claude's pushback, in section 7 of [The Red Dread](https://github.com/rdleonhard/red-dread/blob/main/the-red-dread.md).
 
 ### Claude's pushback
 
@@ -219,7 +219,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | OG (original goo) | The first multicellular eukaryote, as in section 2 |
 | Great Tumor | That lineage at its greatest extent |
 | GO (Gabon organism) | The organism of the Francevillian biota, as in section 3. The question of this paper is whether OG = GO |
-| Red Death | The extinction of the first lineage by red algae, noted in section 7 and set out in The Red Dread |
+| Red Dread | The period in which red algae were a universal pressure, including the extinction of the first lineage noted in section 7; set out in the companion paper of that name |
 | Great Flourishing | The prokaryotic response in section 5, test 3 |
 | Jelly Trees | The benthic osmotrophic lineage in section 7 |
 | Crew | The vertically transmitted editing consortium |
