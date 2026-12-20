@@ -30,7 +30,7 @@ Leonhard calls it the Great Tumor.
 
 - **It does not say any of this has been established.** The fossils were found and described by others. Reading them as the first multicellular eukaryote is the conjecture.
 - **It does not stand alone.** It depends on the Ghostwriter conjecture. The dependence runs one way: if this history is wrong, the Ghostwriter conjecture is untouched.
-- **It no longer covers red algae or sleep.** Those claims were in the first posting and have been moved to a paper of their own. They remain on the record in the [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
+- **It no longer covers red algae or sleep.** Those claims were in the first posting and have been moved to a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread). They remain on the record in the [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
 
 ## How the predictions land
 

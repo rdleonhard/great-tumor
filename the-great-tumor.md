@@ -10,7 +10,7 @@
 
 > **How each section is laid out.** My view comes first. Then pushback from Claude, Anthropic's AI model, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
 
-> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They belong in a paper of their own, and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 6, as consequences and not as part of the claim.
+> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They now have a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread), and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 6, as consequences and not as part of the claim.
 
 ---
 
