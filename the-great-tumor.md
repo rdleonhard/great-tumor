@@ -114,6 +114,8 @@ Five rows agree, two of them only weakly or with an ordinary explanation availab
 
 **Test 1†. Protosteroids in the fossil beds.** If the organism was a eukaryote older than the last common ancestor of living ones, it should have made the early-pathway steroids that mark such organisms in younger rocks ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). The Gabon shales are among the least heat-altered of their age, so the molecules had a chance of surviving. *Prediction:* protosteroids are present in the fossil-bearing layers and richer there than in layers without fossils, and the steranes of modern eukaryotes are absent. *Counts against it:* clean, well-preserved fossil layers with no protosteroids. *A positive result would not show* that the fossils made them, since some bacteria make protosteroids too.
 
+*Why this marker†.* Making steroids is a property of the single cell, older than any body. A gene-based clock puts simple steroid synthesis at about 2.31 billion years ago, some 200 million years before the Gabon beds ([Gold et al. 2017](https://doi.org/10.1038/nature21412)), and the last common ancestor of living eukaryotes already carried most of the pathway ([Desmond & Gribaldo 2009](https://doi.org/10.1093/gbe/evp036)). The first multicellular eukaryote would therefore have inherited it from its single-celled ancestors and needed no new adaptation to make it. The oldest such molecules detected so far are about 1.64 billion years old, so a find in the Gabon beds would be the oldest by some 450 million years.
+
 **Test 2†. No new forms through the section.** If the lineage did not diversify, the forms at the top of the fossil-bearing interval should be the forms at the bottom. *Counts against it:* forms that appear partway up and are absent below, in beds where preservation is equally good.
 
 **Test 3. The prokaryotic response.** *Prediction, from my claims register:* prokaryotic gene families for degrading eukaryotic extracellular material and exudates expanded when this lineage became abundant. With the candidate named, the date to look for is about 2.1 billion years ago.
@@ -166,6 +168,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 |---|---|
 | OG (original goo) | The first multicellular eukaryote, as in section 2 |
 | Great Tumor | That lineage at its greatest extent |
+| GO (Gabon organism) | The organism of the Francevillian biota, as in section 3. The question of this paper is whether OG = GO |
 | Great Flourishing | The prokaryotic response in section 5, test 3 |
 | Jelly Trees | The benthic osmotrophic lineage in section 6 |
 | Crew | The vertically transmitted editing consortium |
@@ -187,12 +190,14 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Brock DA, Douglas TE, Queller DC, Strassmann JE (2011). *Nature* 469: 393–396. [10.1038/nature09668](https://doi.org/10.1038/nature09668)
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
 - Canfield DE et al. (2013). *PNAS*. [10.1073/pnas.1315570110](https://doi.org/10.1073/pnas.1315570110)
+- Desmond E, Gribaldo S (2009). *Genome Biology and Evolution* 1: 364–381. [10.1093/gbe/evp036](https://doi.org/10.1093/gbe/evp036)
 - El Albani A et al. (2010). *Nature*. [10.1038/nature09166](https://doi.org/10.1038/nature09166)
 - El Albani A et al. (2014). *PLoS ONE*. [10.1371/journal.pone.0099438](https://doi.org/10.1371/journal.pone.0099438)
 - El Albani A et al. (2019). *PNAS*. [10.1073/pnas.1815721116](https://doi.org/10.1073/pnas.1815721116)
 - El Khoury A et al. (2025a). *Scientific Reports*. [10.1038/s41598-025-04512-4](https://doi.org/10.1038/s41598-025-04512-4)
 - El Khoury A et al. (2025b). *Nature Communications*. [10.1038/s41467-025-59760-9](https://doi.org/10.1038/s41467-025-59760-9)
 - Eme L, Sharpe SC, Brown MW, Roger AJ (2014). *Cold Spring Harbor Perspectives in Biology* 6(8). [10.1101/cshperspect.a016139](https://doi.org/10.1101/cshperspect.a016139)
+- Gold DA, Caron A, Fournier GP, Summons RE (2017). *Nature* 543: 420–423. [10.1038/nature21412](https://doi.org/10.1038/nature21412)
 - Kipp MA et al. (2017). *PNAS*. [10.1073/pnas.1615867114](https://doi.org/10.1073/pnas.1615867114)
 - Miao L et al. (2024). *Science Advances*. [10.1126/sciadv.adk3208](https://doi.org/10.1126/sciadv.adk3208)
 - Rokas A (2008). *Annual Review of Genetics* 42: 235–251. [10.1146/annurev.genet.42.110807.091513](https://doi.org/10.1146/annurev.genet.42.110807.091513)
