@@ -198,9 +198,15 @@ The difficulty is that the fern's arsenic works against something eating it. A p
 
 Naming the Gabon biota fixes a date, and the date opens a gap. The next multicellular eukaryotes in the record are filaments about 1.63 billion years old, read as likely photosynthetic ([Miao et al. 2024](https://doi.org/10.1126/sciadv.adk3208)), then probable red algae at about 1.6 billion ([Bengtson et al. 2017](https://doi.org/10.1371/journal.pbio.2000735)) and the Gaoyuzhuang blades at 1.56 billion. That is some 450 million years after Gabon, across an interval of low oxygen. For the two lineages to descend from the first, it has to have survived that interval somewhere, and nothing yet shows that it did. The 2010 paper mentions a coiled fossil about two billion years old, *Grypania*, that "may have been eukaryotic"; it is the obvious place to start. On coral reefs, the first posting's objection stands: continents have moved and reefs are young, so "site" needs defining before it can be tested. I state that geology from general knowledge.
 
+*Added later on 20 December 2026, after the author's reply below. A correction in his favour.* He answers that the first lineage outlived Gabon and its trace has not been found yet. There is a recent precedent for exactly that. For decades the molecular record of eukaryotes before about 800 million years ago was read as empty. In 2023 it turned out to hold abundant protosteroids that "had previously remained unnoticed", because the search had been for the wrong molecules ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). Those authors describe a "protosterol biota" that was "widespread and abundant" from at least 1,640 to about 800 million years ago, probably made up of bacteria and stem-group eukaryotes, and they place the arrival of modern eukaryotes at about 800 million years ago, "fuelled by the proliferation of red algae". So the record already shows an early eukaryotic signal that persists for 800 million years and gives way to another when red algae rise. That is the shape the author predicts, both for the survival of his lineage and for its end, and it removes most of the gap I raised above. A second group argues that the missing signal before 780 million years ago "could be a result of poor preservation" ([Eckford-Soper et al. 2022](https://doi.org/10.1073/pnas.2122042119)), which is his "lost signal".
+
+What it does not show. The protosterol biota may have been bacteria in whole or in part, nothing says it was multicellular, and nothing ties it to Gabon. Its record starts at 1,640 million years, so 2,100 to 1,640 is still blank; molecules of this kind survive only in rocks that were never strongly heated ([French et al. 2015](https://doi.org/10.1073/pnas.1419563112)), and such rocks are rare at that age. The published reading of the change at 800 million years is replacement by better competitors, and no one has proposed that red algae consumed the older biota. And one search of well-preserved rocks 1.3 to 1.4 billion years old found no eukaryotic steranes and concluded that eukaryotes were simply scarce ([Nguyen et al. 2019](https://doi.org/10.1111/gbi.12329)). Test 1 now carries more weight: protosteroids in the Gabon beds would be the first link between the Gabon organism and this later record.
+
 ### Leonhard's response
 
-*[Not yet written.]*
+*Entered from the author's message of 20 December 2026, in his words. He holds the second and third sentences loosely, and has not yet written a full response.*
+
+> "OG outlived Gabon, we just haven't found the trace yet. It's possible the signal is lost due to something eating it. We'd see another chemical signal taking its place if that were the case."
 
 ---
 
@@ -243,12 +249,14 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
 - Canfield DE et al. (2013). *PNAS*. [10.1073/pnas.1315570110](https://doi.org/10.1073/pnas.1315570110)
 - Desmond E, Gribaldo S (2009). *Genome Biology and Evolution* 1: 364–381. [10.1093/gbe/evp036](https://doi.org/10.1093/gbe/evp036)
+- Eckford-Soper LK, Andersen KH, Hansen TF, Canfield DE (2022). *PNAS* 119(41): e2122042119. [10.1073/pnas.2122042119](https://doi.org/10.1073/pnas.2122042119)
 - El Albani A et al. (2010). *Nature*. [10.1038/nature09166](https://doi.org/10.1038/nature09166)
 - El Albani A et al. (2014). *PLoS ONE*. [10.1371/journal.pone.0099438](https://doi.org/10.1371/journal.pone.0099438)
 - El Albani A et al. (2019). *PNAS*. [10.1073/pnas.1815721116](https://doi.org/10.1073/pnas.1815721116)
 - El Khoury A et al. (2025a). *Scientific Reports*. [10.1038/s41598-025-04512-4](https://doi.org/10.1038/s41598-025-04512-4)
 - El Khoury A et al. (2025b). *Nature Communications*. [10.1038/s41467-025-59760-9](https://doi.org/10.1038/s41467-025-59760-9)
 - Eme L, Sharpe SC, Brown MW, Roger AJ (2014). *Cold Spring Harbor Perspectives in Biology* 6(8). [10.1101/cshperspect.a016139](https://doi.org/10.1101/cshperspect.a016139)
+- French KL et al. (2015). *PNAS* 112(19): 5915–5920. [10.1073/pnas.1419563112](https://doi.org/10.1073/pnas.1419563112)
 - Gold DA, Caron A, Fournier GP, Summons RE (2017). *Nature* 543: 420–423. [10.1038/nature21412](https://doi.org/10.1038/nature21412)
 - Hood RD et al. (2010). *Cell Host & Microbe* 7(1): 25–37. [10.1016/j.chom.2009.12.007](https://doi.org/10.1016/j.chom.2009.12.007)
 - Keren R et al. (2017). *Nature Communications* 8: 14393. [10.1038/ncomms14393](https://doi.org/10.1038/ncomms14393)
@@ -256,6 +264,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Li J, Pawitwar SS, Rosen BP (2016). *Metallomics* 8(10): 1047–1055. [10.1039/c6mt00168h](https://doi.org/10.1039/c6mt00168h)
 - Miao L et al. (2024). *Science Advances*. [10.1126/sciadv.adk3208](https://doi.org/10.1126/sciadv.adk3208)
 - Nadar VS et al. (2019). *Communications Biology* 2: 131. [10.1038/s42003-019-0365-y](https://doi.org/10.1038/s42003-019-0365-y)
+- Nguyen K et al. (2019). *Geobiology* 17(3): 247–260. [10.1111/gbi.12329](https://doi.org/10.1111/gbi.12329)
 - Porter SM (2016). *Proceedings of the Royal Society B* 283(1831). [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
 - Rathinasabapathi B et al. (2007). *New Phytologist* 175(2): 363–369. [10.1111/j.1469-8137.2007.02099.x](https://doi.org/10.1111/j.1469-8137.2007.02099.x)
 - Rokas A (2008). *Annual Review of Genetics* 42: 235–251. [10.1146/annurev.genet.42.110807.091513](https://doi.org/10.1146/annurev.genet.42.110807.091513)
