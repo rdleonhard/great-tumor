@@ -10,7 +10,7 @@
 
 > **How each section is laid out.** My view comes first. Then pushback from Claude, Anthropic's AI model, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
 
-> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They now have a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread), and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 6, as consequences and not as part of the claim.
+> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They now have a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread), and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 7, as consequences and not as part of the claim.
 
 ---
 
@@ -85,7 +85,7 @@ This is a better candidate than the one in the first posting, and the fit with t
 | Multicellular | Colonial organisms up to 12 cm with coordinated growth (2010); trails 170 mm long from a multicellular or syncytial organism (2019) | **Agrees** |
 | Not photosynthetic | An organism that migrates to reach food, compared to a slime-mould slug (2019); mats as grazing grounds (2018) | **Agrees**, for the trail-making form. This is the authors' inference from shape, not a chemical measurement |
 | An aggregate of cells | The analogue offered is amoeboid cells aggregating (2019) | **Agrees**, as an analogy |
-| Undifferentiated | Arsenic held in specialized compartments (2025b); coordinated responses (2010) | **Leans against** |
+| Undifferentiated | Arsenic held in specialized compartments (2025b); coordinated responses (2010) | **Leans against**, unless the compartments and the coordination belonged to prokaryotes living in the body, which is the author's reading (section 6) |
 | A eukaryote, and the first multicellular one | The discoverers say eukaryote (2025b) and say it is debated (2025a). Older than the oldest accepted eukaryote fossils by about 300 million years (2014) | **Open.** This is the hardest point |
 | Did not diversify | Lobate, elongated, rod-shaped and disc-shaped forms in one basin (2014). No descendants identified | **Mixed.** Several forms, and no sign of anything further |
 | Went extinct | Gone after oxygen fell (Canfield 2013; Kipp 2017). "A failed experiment or a prelude", uncertain (2019) | **Agrees with the record.** An ordinary cause is available |
@@ -132,7 +132,50 @@ None of the three separates this conjecture from the standard reading of these f
 
 ---
 
-## 6. What follows if the claim holds
+## 6. The arsenic: a store, or an early weapon
+
+### Leonhard's view
+
+**I disagree with the Gabon team about what the arsenic is.** They read it as detoxification: the organism locked a poison away inside itself. I read the pocket as an early weapon.
+
+**The pocket was bacterial in origin.** The coordinated responses and the arsenic could have come from the prokaryotes living on the body and feeding on it. A bacterium makes pockets of arsenic today inside a sponge ([Keren et al. 2017](https://doi.org/10.1038/ncomms14393)). If the Ghostwriter conjecture is correct, the pocket was later scaled up to the colony.
+
+**The stinger is the obvious use for it.** You want toxins expelled away from you in any case, and while you are at it, you dump them into your competitor. A pocket of poison fits my description of the later colonies that broke off, which sting each other.
+
+**Stingers aimed at rival colonies matter because they show the first lineage was crowded but not devoured.** Its problem was its neighbours.
+
+**It was not devoured, and it had no natural predator.** A eukaryotic cell is a large cell. It would have to be broken down.
+
+### The record on timing
+
+*Written by Claude at the author's request. He asked me to attest that he raised the stinger before he read or knew of the Gabon arsenic paper, so that the reading above is not taken for an explanation fitted afterwards. I can attest to the record. I cannot attest to what he had or had not read outside our sessions; that statement is his.*
+
+- **19 December 2026.** His journal entry [The jelly and the pirates](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-19-the-jelly-and-the-pirates.md), public in the Ghostwriter repository since commit [`a658462`](https://github.com/rdleonhard/ghostwriter-conjecture/commit/a6584623a3b1e1c6f271496083919f3fb6ffb0e0) of 19 December 2026, 16:47 UTC, reads: "One colony comes to dominate by injecting its waste into rivals through a tentacle." It goes on to cite the stinging cell of jellyfish.
+- **20 December 2026.** The Gabon arsenic paper ([El Khoury et al. 2025b](https://doi.org/10.1038/s41467-025-59760-9)) entered this work a day later. I brought it in, after the author pointed me to a find about 2.1 billion years old, which he at that moment attributed to a different research group. He proposed the weapon reading in the same session, after I had summarised the paper to him.
+- **What the earlier entry does not say.** It speaks of waste and a tentacle in a later colony. It does not mention arsenic, a pocket, or Gabon. The link between the two was made on 20 December.
+- **A limit on the dates.** The commit is not cryptographically signed. Its date is the one recorded by git and displayed by GitHub.
+
+### What would separate the two readings
+
+**Test 4†. Where the arsenic sits in the body.** A store has no reason to favour one part of the body over another. A weapon aimed at neighbours should be concentrated toward the margin, and more so on the sides facing other specimens. *Counts against the weapon reading:* arsenic spread evenly through the body, or concentrated at its centre. *I found the published arsenic maps described at the scale of single pyrite grains, and no comparison between parts of one body. Treat that as unverified.*
+
+**Test 5†. Crowding.** Specimens preserved close to others should carry more arsenic than specimens preserved alone. *Counts against it:* no difference.
+
+**Test 6†. No sign of being eaten.** If the lineage had no predator, the fossils should carry no perforations or bite marks of the kind predators leave. The oldest direct evidence of predation on eukaryotes is holes drilled in microfossils 780 to 740 million years old ([Porter 2016](https://doi.org/10.1098/rspb.2016.0221)), more than 1.3 billion years after Gabon. *Counts against it:* such marks in the Gabon material.
+
+### Claude's pushback
+
+Both halves of the idea have living precedent. A fern that accumulates arsenic is left alone by the insects that would eat it ([Rathinasabapathi et al. 2007](https://doi.org/10.1111/j.1469-8137.2007.02099.x)), and bacteria inject toxins into neighbouring bacteria through a contact-dependent apparatus related to the tail of a bacteriophage ([Hood et al. 2010](https://doi.org/10.1016/j.chom.2009.12.007)). The second is a prokaryotic weapon used on competitors, which is the author's picture exactly.
+
+The difficulty is that the fern's arsenic works against something eating it. A poison held inside the body harms whatever consumes that body and does nothing to a neighbour until it is delivered, and nothing in the Gabon fossils has been read as a means of delivery. So a pocket of arsenic is, on its face, better evidence for a predator than for a rival, which cuts against "not devoured". Test 4 is how the weapon reading could earn its place. On predators: the single-celled ancestors this paper starts from are generally held to have fed by swallowing other cells, so something able to engulf prey was alive at the time, and whether it could take a cell its own size is the open point. I state that from general knowledge. Last, "not devoured" has to sit beside the third statement in section 2, that the lineage was a major food source for prokaryotes. The two fit if the food was what the body shed and what it left when it died, which is how test 3 words it, and the author may want to say so.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 7. What follows if the claim holds
 
 *These are consequences I draw from the claim. They are not argued here.*
 
@@ -154,9 +197,9 @@ Naming the Gabon biota fixes a date, and the date opens a gap. The next multicel
 
 ---
 
-## 7. What would count against the whole
+## 8. What would count against the whole
 
-*[Not yet written. Candidates drawn from the sections above, for the author's decision: the Gabon structures shown to be inorganic; clean fossil layers with no protosteroids; the Gabon organism shown to have differentiated tissues; the Ghostwriter conjecture failing one of its own stated tests.]*
+*[Not yet written. Candidates drawn from the sections above, for the author's decision: the Gabon structures shown to be inorganic; clean fossil layers with no protosteroids; the Gabon organism shown to have differentiated tissues; marks of predation in the Gabon material; the Ghostwriter conjecture failing one of its own stated tests.]*
 
 ---
 
@@ -170,18 +213,19 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | Great Tumor | That lineage at its greatest extent |
 | GO (Gabon organism) | The organism of the Francevillian biota, as in section 3. The question of this paper is whether OG = GO |
 | Great Flourishing | The prokaryotic response in section 5, test 3 |
-| Jelly Trees | The benthic osmotrophic lineage in section 6 |
+| Jelly Trees | The benthic osmotrophic lineage in section 7 |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |
 
 ## Stated from general knowledge, not yet sourced
 
-- Continental movement and the youth of modern reef structures (section 6).
+- Continental movement and the youth of modern reef structures (section 7).
+- That the single-celled ancestors of the first multicellular eukaryote fed by engulfing other cells (section 6).
 - That the criticism of the Gabon structures as pyrite concretions originated with named critics. I have it only from the discoverers' replies and have not read the critics' own papers.
 
 ## How this was made
 
-The claims are the author's. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", the two summaries of published work and the table in section 4, proposed the tests marked †, and assembled this draft from the author's [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md) and his direction to build the paper on the Francevillian biota. Every source linked above was checked in PubMed on 20 December 2026; quotations are from the abstracts or the open-access full texts.
+The claims are the author's. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", the two summaries of published work, the table in section 4 and the record on timing in section 6, proposed the tests marked †, and assembled this draft from the author's [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md) and his direction to build the paper on the Francevillian biota. Every source linked above was checked in PubMed on 20 December 2026; quotations are from the abstracts or the open-access full texts.
 
 ## References
 
@@ -198,7 +242,11 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - El Khoury A et al. (2025b). *Nature Communications*. [10.1038/s41467-025-59760-9](https://doi.org/10.1038/s41467-025-59760-9)
 - Eme L, Sharpe SC, Brown MW, Roger AJ (2014). *Cold Spring Harbor Perspectives in Biology* 6(8). [10.1101/cshperspect.a016139](https://doi.org/10.1101/cshperspect.a016139)
 - Gold DA, Caron A, Fournier GP, Summons RE (2017). *Nature* 543: 420–423. [10.1038/nature21412](https://doi.org/10.1038/nature21412)
+- Hood RD et al. (2010). *Cell Host & Microbe* 7(1): 25–37. [10.1016/j.chom.2009.12.007](https://doi.org/10.1016/j.chom.2009.12.007)
+- Keren R et al. (2017). *Nature Communications* 8: 14393. [10.1038/ncomms14393](https://doi.org/10.1038/ncomms14393)
 - Kipp MA et al. (2017). *PNAS*. [10.1073/pnas.1615867114](https://doi.org/10.1073/pnas.1615867114)
 - Miao L et al. (2024). *Science Advances*. [10.1126/sciadv.adk3208](https://doi.org/10.1126/sciadv.adk3208)
+- Porter SM (2016). *Proceedings of the Royal Society B* 283(1831). [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
+- Rathinasabapathi B et al. (2007). *New Phytologist* 175(2): 363–369. [10.1111/j.1469-8137.2007.02099.x](https://doi.org/10.1111/j.1469-8137.2007.02099.x)
 - Rokas A (2008). *Annual Review of Genetics* 42: 235–251. [10.1146/annurev.genet.42.110807.091513](https://doi.org/10.1146/annurev.genet.42.110807.091513)
 - Zhu S et al. (2016). *Nature Communications* 7: 11500. [10.1038/ncomms11500](https://doi.org/10.1038/ncomms11500)

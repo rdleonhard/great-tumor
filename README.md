@@ -41,7 +41,7 @@ Claude's reading of the claim against the published Francevillian record, offere
 | Multicellular | Colonial organisms up to 12 cm; trails 170 mm long | **Agrees** |
 | Not photosynthetic | An organism that migrates to reach food | **Agrees**, for the trail-making form |
 | An aggregate of cells | Compared by its discoverers to aggregating amoeboid cells | **Agrees**, as an analogy |
-| Undifferentiated | Arsenic held in specialized compartments; coordinated growth | **Leans against** |
+| Undifferentiated | Arsenic held in specialized compartments; coordinated growth | **Leans against**, unless those belonged to bacteria living in the body, which is the author's reading |
 | A eukaryote, and the first multicellular one | About 300 million years older than the oldest accepted eukaryote fossils | **Open.** The hardest point |
 | Did not diversify | Four body forms in one basin; no descendants identified | **Mixed** |
 | Went extinct | Gone after oxygen fell | **Agrees.** An ordinary cause is available |
@@ -55,7 +55,9 @@ Claude's reading of the claim against the published Francevillian record, offere
 
 **3. The prokaryotic response.** Gene families that prokaryotes use to degrade eukaryotic material should have expanded about 2.1 billion years ago. This needs only public genomes, though dating at that depth is very uncertain.
 
-None of the three yet separates this conjecture from the standard reading of these fossils, as an early experiment in multicellularity ended by falling oxygen. That gap is stated in the paper and is open.
+**4 to 6. The arsenic.** The discoverers report arsenic stored in compartments in these bodies and read it as detoxification. Leonhard reads it as an early weapon, made by bacteria living in the body and aimed at rival colonies, in a lineage that was crowded but had no predator. If so, the arsenic should sit toward the margins and the sides facing neighbours, crowded specimens should carry more of it, and the fossils should show no marks of being eaten. The paper sets out what the public record shows about when he first raised the idea.
+
+None of the first three yet separates this conjecture from the standard reading of these fossils, as an early experiment in multicellularity ended by falling oxygen. That gap is stated in the paper and is open.
 
 ## How the paper is laid out
 
