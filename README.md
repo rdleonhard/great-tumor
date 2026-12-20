@@ -74,10 +74,14 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 ## What is in this repository
 
 ```
-the-great-tumor.md     the paper: each claim, the pushback, and the author's response
-README.md              this page
-CITATION.cff           citation metadata
+the-great-tumor.md             the paper: each claim, the pushback, and the author's response
+README.md                      this page
+CITATION.cff                   citation metadata
+media/explainer-script.md      the words spoken in the explainer video
+media/explainer/               the files that build the video
 ```
+
+An explainer video is being prepared. Its [narration script](media/explainer-script.md) is already here.
 
 The premise is argued in a separate repository: [rdleonhard/ghostwriter-conjecture](https://github.com/rdleonhard/ghostwriter-conjecture). The claims were first put on the record there on 20 December 2026, in the [claims register](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
 

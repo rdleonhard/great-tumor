@@ -1,0 +1,5 @@
+media/*.mp4
+__pycache__/
+media/explainer/wav/
+media/explainer/narration.wav
+.DS_Store

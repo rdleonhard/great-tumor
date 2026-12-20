@@ -1,0 +1,233 @@
+{
+ "duration": 142.712,
+ "scenes": [
+  {
+   "name": "title",
+   "t0": 0.0,
+   "t1": 7.656,
+   "sents": [
+    {
+     "cap": "The Great Tumor.",
+     "t0": 1.2,
+     "t1": 2.292
+    },
+    {
+     "cap": "A conjecture about how bodies began.",
+     "t0": 2.672,
+     "t1": 5.113
+    },
+    {
+     "cap": "It has not been tested.",
+     "t0": 5.493,
+     "t1": 7.156
+    }
+   ]
+  },
+  {
+   "name": "premise",
+   "t0": 7.656,
+   "t1": 25.558,
+   "sents": [
+    {
+     "cap": "It starts from a companion idea, called the Ghostwriter conjecture.",
+     "t0": 8.156,
+     "t1": 12.362
+    },
+    {
+     "cap": "A single cell can evolve on its own.",
+     "t0": 12.742,
+     "t1": 15.009
+    },
+    {
+     "cap": "A body made of many cells cannot invent a major new adaptation by itself.",
+     "t0": 15.389,
+     "t1": 20.083
+    },
+    {
+     "cap": "The new material comes from bacteria, handed down from mother to offspring.",
+     "t0": 20.463,
+     "t1": 25.058
+    }
+   ]
+  },
+  {
+   "name": "tumor",
+   "t0": 25.558,
+   "t1": 42.881,
+   "sents": [
+    {
+     "cap": "If that is right, what did early life look like?",
+     "t0": 26.058,
+     "t1": 29.092
+    },
+    {
+     "cap": "First: a body with no plan.",
+     "t0": 29.472,
+     "t1": 31.733
+    },
+    {
+     "cap": "The first many-celled organism was a shapeless mass of cells that did not live on light.",
+     "t0": 32.113,
+     "t1": 36.917
+    },
+    {
+     "cap": "The author calls it the Great Tumor.",
+     "t0": 37.297,
+     "t1": 39.339
+    },
+    {
+     "cap": "It spread, and it never diversified.",
+     "t0": 39.719,
+     "t1": 42.381
+    }
+   ]
+  },
+  {
+   "name": "breakoffs",
+   "t0": 42.881,
+   "t1": 66.29,
+   "sents": [
+    {
+     "cap": "Second: two break-offs.",
+     "t0": 43.381,
+     "t1": 45.587
+    },
+    {
+     "cap": "Bacteria colonised fragments of that mass, and shaped them.",
+     "t0": 45.967,
+     "t1": 49.998
+    },
+    {
+     "cap": "One line settled on the deeper sea floor, and absorbed its food.",
+     "t0": 50.378,
+     "t1": 54.258
+    },
+    {
+     "cap": "The other stayed in shallow water, took in a light-harvesting bacterium, and became the algae.",
+     "t0": 54.638,
+     "t1": 60.348
+    },
+    {
+     "cap": "The Great Tumor itself died out.",
+     "t0": 60.728,
+     "t1": 62.911
+    },
+    {
+     "cap": "No fossil of it has been identified.",
+     "t0": 63.291,
+     "t1": 65.79
+    }
+   ]
+  },
+  {
+   "name": "red",
+   "t0": 66.29,
+   "t1": 75.536,
+   "sents": [
+    {
+     "cap": "Third: the red algae.",
+     "t0": 66.79,
+     "t1": 68.482
+    },
+    {
+     "cap": "The conjecture says every animal lineage met toxic red algae, and either adapted or went extinct.",
+     "t0": 68.862,
+     "t1": 75.036
+    }
+   ]
+  },
+  {
+   "name": "sleep",
+   "t0": 75.536,
+   "t1": 86.256,
+   "sents": [
+    {
+     "cap": "One of those adaptations, it says, is sleep.",
+     "t0": 76.036,
+     "t1": 79.394
+    },
+    {
+     "cap": "Inherited bacteria sensed the light of the red algae, and signalled the animal to stop moving and sink.",
+     "t0": 79.774,
+     "t1": 85.756
+    }
+   ]
+  },
+  {
+   "name": "test",
+   "t0": 86.256,
+   "t1": 111.801,
+   "sents": [
+    {
+     "cap": "That claim can be tested.",
+     "t0": 86.756,
+     "t1": 88.495
+    },
+    {
+     "cap": "Take a box jellyfish, which is colour-blind, and shine on it the light found beneath a red seaweed.",
+     "t0": 88.875,
+     "t1": 94.957
+    },
+    {
+     "cap": "Then repeat with animals raised free of bacteria, and again with the bacteria returned.",
+     "t0": 95.337,
+     "t1": 100.515
+    },
+    {
+     "cap": "If the stillness disappears with the bacteria and comes back with them, the claim survives.",
+     "t0": 100.895,
+     "t1": 106.007
+    },
+    {
+     "cap": "If nothing happens, or it happens without bacteria, the claim fails.",
+     "t0": 106.387,
+     "t1": 111.301
+    }
+   ]
+  },
+  {
+   "name": "honest",
+   "t0": 111.801,
+   "t1": 131.287,
+   "sents": [
+    {
+     "cap": "None of this has been tested.",
+     "t0": 112.301,
+     "t1": 114.068
+    },
+    {
+     "cap": "The paper prints an objection beside every claim.",
+     "t0": 114.448,
+     "t1": 117.476
+    },
+    {
+     "cap": "Fossils suggest red algae are 1.6 billion years old, which pushes the whole story further back, with no fossil to anchor it.",
+     "t0": 117.856,
+     "t1": 125.923
+    },
+    {
+     "cap": "And many-celled life is thought to have arisen many times, not once.",
+     "t0": 126.303,
+     "t1": 130.787
+    }
+   ]
+  },
+  {
+   "name": "call",
+   "t0": 131.287,
+   "t1": 142.712,
+   "sents": [
+    {
+     "cap": "The conjecture is on the record so that someone with a laboratory can try to break it.",
+     "t0": 131.787,
+     "t1": 136.603
+    },
+    {
+     "cap": "The paper and the tests are on GitHub.",
+     "t0": 136.983,
+     "t1": 139.212
+    }
+   ]
+  }
+ ]
+}
