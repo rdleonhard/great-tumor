@@ -146,6 +146,8 @@ None of the three separates this conjecture from the standard reading of these f
 
 **It was not devoured, and it had no natural predator.** A eukaryotic cell is a large cell. It would have to be broken down.
 
+**Added later on 20 December 2026, after reading the record below.** My earlier entry spoke of waste, not arsenic. If the arsenic was not waste, I assume it was waste at one point and later became more potent.
+
 ### The record on timing
 
 *Written by Claude at the author's request. He asked me to attest that he raised the stinger before he read or knew of the Gabon arsenic paper, so that the reading above is not taken for an explanation fitted afterwards. I can attest to the record. I cannot attest to what he had or had not read outside our sessions; that statement is his.*
@@ -153,6 +155,7 @@ None of the three separates this conjecture from the standard reading of these f
 - **19 December 2026.** His journal entry [The jelly and the pirates](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-19-the-jelly-and-the-pirates.md), public in the Ghostwriter repository since commit [`a658462`](https://github.com/rdleonhard/ghostwriter-conjecture/commit/a6584623a3b1e1c6f271496083919f3fb6ffb0e0) of 19 December 2026, 16:47 UTC, reads: "One colony comes to dominate by injecting its waste into rivals through a tentacle." It goes on to cite the stinging cell of jellyfish.
 - **20 December 2026.** The Gabon arsenic paper ([El Khoury et al. 2025b](https://doi.org/10.1038/s41467-025-59760-9)) entered this work a day later. I brought it in, after the author pointed me to a find about 2.1 billion years old, which he at that moment attributed to a different research group. He proposed the weapon reading in the same session, after I had summarised the paper to him.
 - **What the earlier entry does not say.** It speaks of waste and a tentacle in a later colony. It does not mention arsenic, a pocket, or Gabon. The link between the two was made on 20 December.
+- **The author's statement.** Asked on 20 December 2026, he states that he had never heard of the paper before I raised it: "100% never heard of the paper."
 - **A limit on the dates.** The commit is not cryptographically signed. Its date is the one recorded by git and displayed by GitHub.
 
 ### What would separate the two readings
@@ -167,7 +170,9 @@ None of the three separates this conjecture from the standard reading of these f
 
 Both halves of the idea have living precedent. A fern that accumulates arsenic is left alone by the insects that would eat it ([Rathinasabapathi et al. 2007](https://doi.org/10.1111/j.1469-8137.2007.02099.x)), and bacteria inject toxins into neighbouring bacteria through a contact-dependent apparatus related to the tail of a bacteriophage ([Hood et al. 2010](https://doi.org/10.1016/j.chom.2009.12.007)). The second is a prokaryotic weapon used on competitors, which is the author's picture exactly.
 
-The difficulty is that the fern's arsenic works against something eating it. A poison held inside the body harms whatever consumes that body and does nothing to a neighbour until it is delivered, and nothing in the Gabon fossils has been read as a means of delivery. So a pocket of arsenic is, on its face, better evidence for a predator than for a rival, which cuts against "not devoured". Test 4 is how the weapon reading could earn its place. On predators: the single-celled ancestors this paper starts from are generally held to have fed by swallowing other cells, so something able to engulf prey was alive at the time, and whether it could take a cell its own size is the open point. I state that from general knowledge. Last, "not devoured" has to sit beside the third statement in section 2, that the lineage was a major food source for prokaryotes. The two fit if the food was what the body shed and what it left when it died, which is how test 3 words it, and the author may want to say so.
+On waste, the published chemistry runs the author's way. Arsenic is a chemical element, so no organism makes it. It enters a cell by accident, through the channels that take up phosphate, and the cell converts it and pumps it out or locks it away; that is the model the Gabon team itself gives (2025b). In the plain sense it is waste. Bacteria also convert it to forms more poisonous than the one that came in. One of these, methylarsenite, is "considerably more toxic" than the inorganic form and has been proposed as "a primordial antibiotic" ([Li, Pawitwar & Rosen 2016](https://doi.org/10.1039/c6mt00168h)), and a soil bacterium makes an arsenic compound that works as a broad-spectrum antibiotic against other bacteria ([Nadar et al. 2019](https://doi.org/10.1038/s42003-019-0365-y)). So "waste, later made more potent" describes something bacteria are known to do with arsenic. Two cautions. The primordial-antibiotic idea is its authors' proposal. And the same paper says that in oxygenated water the methylated forms are oxidized to non-toxic ones, and the Gabon organisms lived in oxygenated water.
+
+The difficulty is that the fern's arsenic works against something eating it. A poison held inside the body harms whatever consumes that body and does nothing to a neighbour until it is delivered, and nothing in the Gabon fossils has been read as a means of delivery. A compound released into the water, as the bacterial antibiotics above are, would need no such structure, which weakens this objection for the bacterial stage and leaves it standing for the stored pocket. So a pocket of arsenic is, on its face, better evidence for a predator than for a rival, which cuts against "not devoured". Test 4 is how the weapon reading could earn its place. On predators: the single-celled ancestors this paper starts from are generally held to have fed by swallowing other cells, so something able to engulf prey was alive at the time, and whether it could take a cell its own size is the open point. I state that from general knowledge. Last, "not devoured" has to sit beside the third statement in section 2, that the lineage was a major food source for prokaryotes. The two fit if the food was what the body shed and what it left when it died, which is how test 3 words it, and the author may want to say so.
 
 ### Leonhard's response
 
@@ -245,7 +250,9 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Hood RD et al. (2010). *Cell Host & Microbe* 7(1): 25–37. [10.1016/j.chom.2009.12.007](https://doi.org/10.1016/j.chom.2009.12.007)
 - Keren R et al. (2017). *Nature Communications* 8: 14393. [10.1038/ncomms14393](https://doi.org/10.1038/ncomms14393)
 - Kipp MA et al. (2017). *PNAS*. [10.1073/pnas.1615867114](https://doi.org/10.1073/pnas.1615867114)
+- Li J, Pawitwar SS, Rosen BP (2016). *Metallomics* 8(10): 1047–1055. [10.1039/c6mt00168h](https://doi.org/10.1039/c6mt00168h)
 - Miao L et al. (2024). *Science Advances*. [10.1126/sciadv.adk3208](https://doi.org/10.1126/sciadv.adk3208)
+- Nadar VS et al. (2019). *Communications Biology* 2: 131. [10.1038/s42003-019-0365-y](https://doi.org/10.1038/s42003-019-0365-y)
 - Porter SM (2016). *Proceedings of the Royal Society B* 283(1831). [10.1098/rspb.2016.0221](https://doi.org/10.1098/rspb.2016.0221)
 - Rathinasabapathi B et al. (2007). *New Phytologist* 175(2): 363–369. [10.1111/j.1469-8137.2007.02099.x](https://doi.org/10.1111/j.1469-8137.2007.02099.x)
 - Rokas A (2008). *Annual Review of Genetics* 42: 235–251. [10.1146/annurev.genet.42.110807.091513](https://doi.org/10.1146/annurev.genet.42.110807.091513)
