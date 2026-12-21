@@ -1,5 +1,5 @@
 {
- "duration": 179.493,
+ "duration": 192.966,
  "scenes": [
   {
    "name": "title",
@@ -117,128 +117,133 @@
   {
    "name": "landing",
    "t0": 76.311,
-   "t1": 112.97,
+   "t1": 123.283,
    "sents": [
     {
-     "cap": "Set the conjecture beside those fossils.",
+     "cap": "The author asks Claude, an AI model, to push back hard on every claim, so that he has to defend it scientifically.",
      "t0": 76.811,
-     "t1": 79.377
+     "t1": 84.285
+    },
+    {
+     "cap": "This is Claude's reading of the conjecture against those fossils. It is not the author's.",
+     "t0": 84.665,
+     "t1": 89.69
     },
     {
      "cap": "Many cells, moving to food instead of living on light: that agrees.",
-     "t0": 79.757,
-     "t1": 84.311
+     "t0": 90.07,
+     "t1": 94.624
     },
     {
      "cap": "A gathering of separate cells, like the slime mould: that agrees, as a comparison.",
-     "t0": 84.691,
-     "t1": 90.441
+     "t0": 95.004,
+     "t1": 100.754
     },
     {
      "cap": "But the team also reports arsenic held in specialised compartments, which leans against a body with no parts.",
-     "t0": 90.821,
-     "t1": 97.488
+     "t0": 101.134,
+     "t1": 107.801
     },
     {
      "cap": "The author reads those pockets as the work of bacteria living in the body.",
-     "t0": 97.868,
-     "t1": 101.929
+     "t0": 108.181,
+     "t1": 112.242
     },
     {
      "cap": "And the hardest question is open.",
-     "t0": 102.309,
-     "t1": 104.321
+     "t0": 112.622,
+     "t1": 114.634
     },
     {
      "cap": "Whether these are fossils is still debated, and the claim that their cells had a nucleus rests, so far, on the team that found them.",
-     "t0": 104.701,
-     "t1": 112.47
+     "t0": 115.014,
+     "t1": 122.783
     }
    ]
   },
   {
    "name": "test",
-   "t0": 112.97,
-   "t1": 149.395,
+   "t0": 123.283,
+   "t1": 159.708,
    "sents": [
     {
      "cap": "That question has a chemical test.",
-     "t0": 113.47,
-     "t1": 115.743
+     "t0": 123.783,
+     "t1": 126.056
     },
     {
      "cap": "Cells with a nucleus build molecules called sterols into their membranes, and traces of them can survive in rock.",
-     "t0": 116.123,
-     "t1": 123.02
+     "t0": 126.436,
+     "t1": 133.333
     },
     {
      "cap": "The oldest found so far are 1.64 billion years old.",
-     "t0": 123.4,
-     "t1": 127.462
+     "t0": 133.713,
+     "t1": 137.775
     },
     {
      "cap": "The author has found no report of anyone looking for them in the Gabon fossil beds.",
-     "t0": 127.842,
-     "t1": 132.577
+     "t0": 138.155,
+     "t1": 142.89
     },
     {
      "cap": "If they are there, and richer in the layers with fossils than in the layers without, the candidate survives.",
-     "t0": 132.957,
-     "t1": 138.823
+     "t0": 143.27,
+     "t1": 149.136
     },
     {
      "cap": "If clean, well-preserved fossil layers hold none, it is in trouble.",
-     "t0": 139.203,
-     "t1": 143.537
+     "t0": 149.516,
+     "t1": 153.85
     },
     {
      "cap": "Even a find would not settle it, because some bacteria make these molecules too.",
-     "t0": 143.917,
-     "t1": 148.895
+     "t0": 154.23,
+     "t1": 159.208
     }
    ]
   },
   {
    "name": "honest",
-   "t0": 149.395,
-   "t1": 168.069,
+   "t0": 159.708,
+   "t1": 181.541,
    "sents": [
     {
      "cap": "None of this has been tested.",
-     "t0": 149.895,
-     "t1": 151.662
+     "t0": 160.208,
+     "t1": 161.975
     },
     {
-     "cap": "The paper prints an objection beside every claim.",
-     "t0": 152.042,
-     "t1": 155.07
+     "cap": "The paper prints Claude's pushback beside every claim, and leaves room for the author's answer.",
+     "t0": 162.355,
+     "t1": 167.823
     },
     {
-     "cap": "Falling oxygen already explains why these organisms vanished, with no help from the conjecture.",
-     "t0": 155.45,
-     "t1": 161.206
+     "cap": "Claude's main objection is that falling oxygen already explains why these organisms vanished.",
+     "t0": 168.203,
+     "t1": 173.581
     },
     {
-     "cap": "And the next many-celled fossils of cells with a nucleus are about 450 million years younger.",
-     "t0": 161.586,
-     "t1": 167.569
+     "cap": "The author does not accept that. He holds that the lineage outlived Gabon, and that its trace has not been found yet.",
+     "t0": 173.961,
+     "t1": 181.041
     }
    ]
   },
   {
    "name": "call",
-   "t0": 168.069,
-   "t1": 179.493,
+   "t0": 181.541,
+   "t1": 192.966,
    "sents": [
     {
      "cap": "The conjecture is on the record so that someone with a laboratory can try to break it.",
-     "t0": 168.569,
-     "t1": 173.384
+     "t0": 182.041,
+     "t1": 186.857
     },
     {
      "cap": "The paper and the tests are on GitHub.",
-     "t0": 173.764,
-     "t1": 175.993
+     "t0": 187.237,
+     "t1": 189.466
     }
    ]
   }

@@ -22,7 +22,8 @@ SCENES = [
    ("Some left trails, which the team reads as a mass of cells moving to reach food, and compares to a slime mould.", None),
    ("Then oxygen fell, and they disappear from the record.", None)]),
  ("landing", [
-   ("Set the conjecture beside those fossils.", None),
+   ("The author asks Claude, an AI model, to push back hard on every claim, so that he has to defend it scientifically.", None),
+   ("This is Claude's reading of the conjecture against those fossils. It is not the author's.", None),
    ("Many cells, moving to food instead of living on light: that agrees.", None),
    ("A gathering of separate cells, like the slime mould: that agrees, as a comparison.", None),
    ("But the team also reports arsenic held in specialised compartments, which leans against a body with no parts.", None),
@@ -39,9 +40,9 @@ SCENES = [
    ("Even a find would not settle it, because some bacteria make these molecules too.", None)]),
  ("honest", [
    ("None of this has been tested.", None),
-   ("The paper prints an objection beside every claim.", None),
-   ("Falling oxygen already explains why these organisms vanished, with no help from the conjecture.", None),
-   ("And the next many-celled fossils of cells with a nucleus are about 450 million years younger.", None)]),
+   ("The paper prints Claude's pushback beside every claim, and leaves room for the author's answer.", None),
+   ("Claude's main objection is that falling oxygen already explains why these organisms vanished.", None),
+   ("The author does not accept that. He holds that the lineage outlived Gabon, and that its trace has not been found yet.", None)]),
  ("call", [
    ("The conjecture is on the record so that someone with a laboratory can try to break it.", None),
    ("The paper and the tests are on GitHub.", None)]),

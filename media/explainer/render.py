@@ -353,14 +353,20 @@ def sc_gabon(c, t, s, cs, es):
 
 
 def sc_landing(c, t, s, cs, es):
-    heading(c, 'How the predictions land', 'the conjecture beside the Gabon record', ramp(t, cs[0], 0.6))
-    rows = [(228, 130, cs[1], 'Many cells, not living on light', cs[1], 'colonies of cells; trails of a mass moving to food',
+    heading(c, 'How the predictions land', "Claude's reading, made at the author's request  ·  not the author's view", ramp(t, cs[0], 0.6))
+    ia = min(ramp(t, cs[0] + 0.2, 0.7), 1 - ramp(t, cs[2] - 0.5, 0.4))
+    if ia > 0.01:
+        c.rrect(300, 360, 1620, 640, 28, fill=A((255, 255, 255), 0.045 * ia), outline=A(GREY, 0.6 * ia), width=2)
+        c.text(960, 440, 'The author asks Claude for rigorous pushback', DEMI, 46, INK, ia)
+        c.text(960, 508, 'so that he has to defend the conjecture scientifically', MED, 36, (200, 214, 228), ia)
+        c.text(960, 580, "What follows is Claude's reading. It is not the author's view.", MED, 32, GOLD, ia * ramp(t, cs[1], 0.6))
+    rows = [(228, 130, cs[2], 'Many cells, not living on light', cs[2], 'colonies of cells; trails of a mass moving to food',
              'AGREES', GREEN, None, None),
-            (380, 130, cs[2], 'A gathering of separate cells', cs[2], "the team's own comparison is a slime mould",
+            (380, 130, cs[3], 'A gathering of separate cells', cs[3], "the team's own comparison is a slime mould",
              'AGREES, AS A COMPARISON', GREEN, None, None),
-            (532, 170, cs[3], 'No specialised parts', cs[3], 'arsenic held in specialised compartments',
-             'LEANS AGAINST', ORANGE, cs[4], "the author's reading: the work of bacteria living in the body"),
-            (724, 130, cs[5], 'Cells with a nucleus', cs[6], 'still debated as fossils; the claim rests on the team that found them',
+            (532, 170, cs[4], 'No specialised parts', cs[4], 'arsenic held in specialised compartments',
+             'LEANS AGAINST', ORANGE, cs[5], "the author's reading: the work of bacteria living in the body"),
+            (724, 130, cs[6], 'Cells with a nucleus', cs[7], 'still debated as fossils; the claim rests on the team that found them',
              'OPEN', GREY, None, None)]
     for (y, hgt, t0, claim, t1, rec, verdict, col, t2, extra) in rows:
         a = ramp(t, t0 - 0.1, 0.7)
@@ -376,7 +382,7 @@ def sc_landing(c, t, s, cs, es):
         wd = 64 + len(verdict) * 15.5
         c.rrect(1690 - wd, y + 22, 1690, y + 68, 23, fill=A(col, 0.16 * va), outline=A(col, va), width=2)
         c.text(1690 - wd / 2, y + 45, verdict, DEMI, 24, col, va)
-    c.text(960, 886, 'El Albani et al. 2010, 2019  ·  El Khoury et al. 2025', 0, 20, MUTED, ramp(t, cs[1], 0.8), 'mm', MENLO)
+    c.text(960, 886, 'El Albani et al. 2010, 2019  ·  El Khoury et al. 2025', 0, 20, MUTED, ramp(t, cs[2], 0.8), 'mm', MENLO)
 
 
 def sc_test(c, t, s, cs, es):
@@ -433,20 +439,19 @@ def sc_test(c, t, s, cs, es):
 def sc_honest(c, t, s, cs, es):
     blob(c, t, 1.0, 0.07)
     c.text(960, 210, 'None of this has been tested', HEAVY, 76, INK, ramp(t, cs[0] - 0.2, 0.7))
-    rows = [(cs[1], 'An objection is printed beside every claim', None, None),
-            (cs[2], 'Falling oxygen already explains why they vanished', 'the conjecture is not needed for that',
-             'Canfield et al. 2013 · Kipp et al. 2017'),
-            (cs[3], 'Next many-celled fossils of cells with a nucleus: 450 million years younger',
-             'the record between has not shown this lineage', 'Miao et al. 2024')]
-    y = 370
-    for (t0, main, sub, src) in rows:
+    rows = [(cs[1], "Claude's pushback is printed beside every claim", "with room for the author's answer", None, GREY, INK),
+            (cs[2], "Claude's main objection: falling oxygen already explains why they vanished", 'the standard account',
+             'Canfield et al. 2013 · Kipp et al. 2017', ORANGE, INK),
+            (cs[3], 'The author does not accept that', 'he holds that the lineage outlived Gabon, and that its trace has not been found yet',
+             None, GOLD, GOLD)]
+    y = 340
+    for (t0, main, sub, src, bar, col) in rows:
         a = ramp(t, t0 - 0.1, 0.7)
-        hgt = 150 if sub else 104
+        hgt = 150
         c.rrect(200, y, 1720, y + hgt, 22, fill=A((255, 255, 255), 0.045 * a), outline=A((120, 150, 180), 0.5 * a), width=2)
-        c.rrect(200, y, 212, y + hgt, 6, fill=A(ORANGE, a))
-        c.text(256, y + (50 if sub else hgt / 2), main, DEMI, 36, INK, a, 'lm')
-        if sub:
-            c.text(256, y + 104, sub, REG, 30, MUTED, a, 'lm')
+        c.rrect(200, y, 212, y + hgt, 6, fill=A(bar, a))
+        c.text(256, y + 50, main, DEMI, 36, col, a, 'lm')
+        c.text(256, y + 104, sub, REG, 30, MUTED, a, 'lm')
         if src:
             c.text(1680, y + 104, src, 0, 22, MUTED, a, 'rm', MENLO)
         y += hgt + 26
@@ -463,7 +468,7 @@ def sc_call(c, t, s, cs, es):
 
 SCENE_FN = dict(title=(sc_title, False), premise=(sc_premise, False), claim=(sc_claim, True), gabon=(sc_gabon, False),
                 landing=(sc_landing, False), test=(sc_test, False), honest=(sc_honest, False), call=(sc_call, False))
-CHIP = dict(gabon=('PUBLISHED RESEARCH', SKY), landing=("CLAUDE'S READING", GREY))
+CHIP = dict(gabon=('PUBLISHED RESEARCH', SKY), landing=("CLAUDE'S PUSHBACK", GREY))
 
 
 def wrap(d, s, f, maxw):
