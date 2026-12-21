@@ -26,7 +26,7 @@ Leonhard sets out the history of complex life as a sequence of six stages. This 
 | **3** | **The first multicellular eukaryote** | **The Great Tumor (here)** |
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
-| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
+| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
 
 ## The conjecture in plain words
 
