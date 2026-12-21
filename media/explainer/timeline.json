@@ -1,10 +1,10 @@
 {
- "duration": 142.712,
+ "duration": 179.493,
  "scenes": [
   {
    "name": "title",
    "t0": 0.0,
-   "t1": 7.656,
+   "t1": 8.481,
    "sents": [
     {
      "cap": "The Great Tumor.",
@@ -12,220 +12,233 @@
      "t1": 2.292
     },
     {
-     "cap": "A conjecture about how bodies began.",
+     "cap": "A conjecture about the first body made of many cells.",
      "t0": 2.672,
-     "t1": 5.113
+     "t1": 5.937
     },
     {
      "cap": "It has not been tested.",
-     "t0": 5.493,
-     "t1": 7.156
+     "t0": 6.317,
+     "t1": 7.981
     }
    ]
   },
   {
    "name": "premise",
-   "t0": 7.656,
-   "t1": 25.558,
+   "t0": 8.481,
+   "t1": 26.382,
    "sents": [
     {
      "cap": "It starts from a companion idea, called the Ghostwriter conjecture.",
-     "t0": 8.156,
-     "t1": 12.362
+     "t0": 8.981,
+     "t1": 13.187
     },
     {
      "cap": "A single cell can evolve on its own.",
-     "t0": 12.742,
-     "t1": 15.009
+     "t0": 13.567,
+     "t1": 15.834
     },
     {
      "cap": "A body made of many cells cannot invent a major new adaptation by itself.",
-     "t0": 15.389,
-     "t1": 20.083
+     "t0": 16.214,
+     "t1": 20.907
     },
     {
      "cap": "The new material comes from bacteria, handed down from mother to offspring.",
-     "t0": 20.463,
-     "t1": 25.058
+     "t0": 21.287,
+     "t1": 25.882
     }
    ]
   },
   {
-   "name": "tumor",
-   "t0": 25.558,
-   "t1": 42.881,
+   "name": "claim",
+   "t0": 26.382,
+   "t1": 44.195,
    "sents": [
     {
-     "cap": "If that is right, what did early life look like?",
-     "t0": 26.058,
-     "t1": 29.092
+     "cap": "So what was the first such body like?",
+     "t0": 26.882,
+     "t1": 29.332
     },
     {
-     "cap": "First: a body with no plan.",
-     "t0": 29.472,
-     "t1": 31.733
+     "cap": "The conjecture says it was a shapeless mass of cells, with no specialised parts, that did not live on light.",
+     "t0": 29.712,
+     "t1": 36.27
     },
     {
-     "cap": "The first many-celled organism was a shapeless mass of cells that did not live on light.",
-     "t0": 32.113,
-     "t1": 36.917
+     "cap": "It spread, it fed the bacteria around it, and it never diversified.",
+     "t0": 36.65,
+     "t1": 41.274
     },
     {
      "cap": "The author calls it the Great Tumor.",
-     "t0": 37.297,
-     "t1": 39.339
-    },
-    {
-     "cap": "It spread, and it never diversified.",
-     "t0": 39.719,
-     "t1": 42.381
+     "t0": 41.654,
+     "t1": 43.695
     }
    ]
   },
   {
-   "name": "breakoffs",
-   "t0": 42.881,
-   "t1": 66.29,
+   "name": "gabon",
+   "t0": 44.195,
+   "t1": 76.311,
    "sents": [
     {
-     "cap": "Second: two break-offs.",
-     "t0": 43.381,
-     "t1": 45.587
+     "cap": "Is there anything like that in the rocks?",
+     "t0": 44.695,
+     "t1": 46.95
     },
     {
-     "cap": "Bacteria colonised fragments of that mass, and shaped them.",
-     "t0": 45.967,
-     "t1": 49.998
+     "cap": "The author's candidate comes from Gabon, in central Africa.",
+     "t0": 47.33,
+     "t1": 51.171
     },
     {
-     "cap": "One line settled on the deeper sea floor, and absorbed its food.",
-     "t0": 50.378,
-     "t1": 54.258
+     "cap": "In black shale 2.1 billion years old, a research team found structures up to 12 centimetres across.",
+     "t0": 51.551,
+     "t1": 58.52
     },
     {
-     "cap": "The other stayed in shallow water, took in a light-harvesting bacterium, and became the algae.",
-     "t0": 54.638,
-     "t1": 60.348
+     "cap": "They describe them as large colonies of cells that grew in a coordinated way, in a sea that held oxygen.",
+     "t0": 58.9,
+     "t1": 64.972
     },
     {
-     "cap": "The Great Tumor itself died out.",
-     "t0": 60.728,
-     "t1": 62.911
+     "cap": "Some left trails, which the team reads as a mass of cells moving to reach food, and compares to a slime mould.",
+     "t0": 65.352,
+     "t1": 72.261
     },
     {
-     "cap": "No fossil of it has been identified.",
-     "t0": 63.291,
-     "t1": 65.79
+     "cap": "Then oxygen fell, and they disappear from the record.",
+     "t0": 72.641,
+     "t1": 75.811
     }
    ]
   },
   {
-   "name": "red",
-   "t0": 66.29,
-   "t1": 75.536,
+   "name": "landing",
+   "t0": 76.311,
+   "t1": 112.97,
    "sents": [
     {
-     "cap": "Third: the red algae.",
-     "t0": 66.79,
-     "t1": 68.482
+     "cap": "Set the conjecture beside those fossils.",
+     "t0": 76.811,
+     "t1": 79.377
     },
     {
-     "cap": "The conjecture says every animal lineage met toxic red algae, and either adapted or went extinct.",
-     "t0": 68.862,
-     "t1": 75.036
-    }
-   ]
-  },
-  {
-   "name": "sleep",
-   "t0": 75.536,
-   "t1": 86.256,
-   "sents": [
-    {
-     "cap": "One of those adaptations, it says, is sleep.",
-     "t0": 76.036,
-     "t1": 79.394
+     "cap": "Many cells, moving to food instead of living on light: that agrees.",
+     "t0": 79.757,
+     "t1": 84.311
     },
     {
-     "cap": "Inherited bacteria sensed the light of the red algae, and signalled the animal to stop moving and sink.",
-     "t0": 79.774,
-     "t1": 85.756
+     "cap": "A gathering of separate cells, like the slime mould: that agrees, as a comparison.",
+     "t0": 84.691,
+     "t1": 90.441
+    },
+    {
+     "cap": "But the team also reports arsenic held in specialised compartments, which leans against a body with no parts.",
+     "t0": 90.821,
+     "t1": 97.488
+    },
+    {
+     "cap": "The author reads those pockets as the work of bacteria living in the body.",
+     "t0": 97.868,
+     "t1": 101.929
+    },
+    {
+     "cap": "And the hardest question is open.",
+     "t0": 102.309,
+     "t1": 104.321
+    },
+    {
+     "cap": "Whether these are fossils is still debated, and the claim that their cells had a nucleus rests, so far, on the team that found them.",
+     "t0": 104.701,
+     "t1": 112.47
     }
    ]
   },
   {
    "name": "test",
-   "t0": 86.256,
-   "t1": 111.801,
+   "t0": 112.97,
+   "t1": 149.395,
    "sents": [
     {
-     "cap": "That claim can be tested.",
-     "t0": 86.756,
-     "t1": 88.495
+     "cap": "That question has a chemical test.",
+     "t0": 113.47,
+     "t1": 115.743
     },
     {
-     "cap": "Take a box jellyfish, which is colour-blind, and shine on it the light found beneath a red seaweed.",
-     "t0": 88.875,
-     "t1": 94.957
+     "cap": "Cells with a nucleus build molecules called sterols into their membranes, and traces of them can survive in rock.",
+     "t0": 116.123,
+     "t1": 123.02
     },
     {
-     "cap": "Then repeat with animals raised free of bacteria, and again with the bacteria returned.",
-     "t0": 95.337,
-     "t1": 100.515
+     "cap": "The oldest found so far are 1.64 billion years old.",
+     "t0": 123.4,
+     "t1": 127.462
     },
     {
-     "cap": "If the stillness disappears with the bacteria and comes back with them, the claim survives.",
-     "t0": 100.895,
-     "t1": 106.007
+     "cap": "The author has found no report of anyone looking for them in the Gabon fossil beds.",
+     "t0": 127.842,
+     "t1": 132.577
     },
     {
-     "cap": "If nothing happens, or it happens without bacteria, the claim fails.",
-     "t0": 106.387,
-     "t1": 111.301
+     "cap": "If they are there, and richer in the layers with fossils than in the layers without, the candidate survives.",
+     "t0": 132.957,
+     "t1": 138.823
+    },
+    {
+     "cap": "If clean, well-preserved fossil layers hold none, it is in trouble.",
+     "t0": 139.203,
+     "t1": 143.537
+    },
+    {
+     "cap": "Even a find would not settle it, because some bacteria make these molecules too.",
+     "t0": 143.917,
+     "t1": 148.895
     }
    ]
   },
   {
    "name": "honest",
-   "t0": 111.801,
-   "t1": 131.287,
+   "t0": 149.395,
+   "t1": 168.069,
    "sents": [
     {
      "cap": "None of this has been tested.",
-     "t0": 112.301,
-     "t1": 114.068
+     "t0": 149.895,
+     "t1": 151.662
     },
     {
      "cap": "The paper prints an objection beside every claim.",
-     "t0": 114.448,
-     "t1": 117.476
+     "t0": 152.042,
+     "t1": 155.07
     },
     {
-     "cap": "Fossils suggest red algae are 1.6 billion years old, which pushes the whole story further back, with no fossil to anchor it.",
-     "t0": 117.856,
-     "t1": 125.923
+     "cap": "Falling oxygen already explains why these organisms vanished, with no help from the conjecture.",
+     "t0": 155.45,
+     "t1": 161.206
     },
     {
-     "cap": "And many-celled life is thought to have arisen many times, not once.",
-     "t0": 126.303,
-     "t1": 130.787
+     "cap": "And the next many-celled fossils of cells with a nucleus are about 450 million years younger.",
+     "t0": 161.586,
+     "t1": 167.569
     }
    ]
   },
   {
    "name": "call",
-   "t0": 131.287,
-   "t1": 142.712,
+   "t0": 168.069,
+   "t1": 179.493,
    "sents": [
     {
      "cap": "The conjecture is on the record so that someone with a laboratory can try to break it.",
-     "t0": 131.787,
-     "t1": 136.603
+     "t0": 168.569,
+     "t1": 173.384
     },
     {
      "cap": "The paper and the tests are on GitHub.",
-     "t0": 136.983,
-     "t1": 139.212
+     "t0": 173.764,
+     "t1": 175.993
     }
    ]
   }

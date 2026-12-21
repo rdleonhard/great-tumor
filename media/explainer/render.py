@@ -146,73 +146,6 @@ def bact(c, x, y, ang, a=1.0, col=GOLD, L=15, wd=7):
     c.circle(x + dx, y + dy, wd / 2, fill=A(col, a))
 
 
-def blade(c, x0, y0, L, wmax, sway, col, a=1.0, up=True, n=12):
-    if L <= 2 or a <= 0.01:
-        return
-    left, right = [], []
-    for i in range(n + 1):
-        s = i / n
-        cx = x0 + sway * s * s
-        cy = y0 - L * s if up else y0 + L * s
-        hw = wmax * math.sin(math.pi * (0.10 + 0.90 * s)) ** 0.8
-        left.append((cx - hw, cy))
-        right.append((cx + hw, cy))
-    c.poly(left + right[::-1], fill=A(col, a))
-
-
-_rc = random.Random(7)
-CANOPY = [(x + _rc.uniform(-12, 12), _rc.uniform(110, 230), _rc.uniform(13, 22), _rc.random(), _rc.uniform(0, 6.28))
-          for x in range(-20, W + 40, 34)]
-
-
-def canopy(c, t, g=1.0, x0=-50, x1=W + 50, ytop=-12, scale=1.0, a=1.0):
-    for (x, L, wd, shade, ph) in CANOPY:
-        if x < x0 or x > x1:
-            continue
-        col = mix((150, 30, 34), (222, 64, 50), shade)
-        blade(c, x, ytop, L * g * scale, wd * scale, 26 * scale * math.sin(t * 0.7 + ph), col, 0.92 * a, up=False)
-
-
-def redlight(c, x0, x1, ytop, ybot, inten, spread=60):
-    if inten <= 0.01:
-        return
-    n = 30
-    for k in range(n):
-        f = (k + 1) / n
-        yb = lerp(ytop, ybot, f)
-        sp = spread * f
-        c.poly([(x0, ytop), (x1, ytop), (x1 + sp, yb), (x0 - sp, yb)], fill=A((255, 58, 46), 0.3 / n * inten))
-
-
-def jelly(c, x, y, sz, t, mot=1.0, a=1.0, dots=0, flash=0.0, ph0=0.0, col=(150, 215, 245)):
-    if a <= 0.01:
-        return
-    ph = mot * (0.5 + 0.5 * math.sin(2 * math.pi * 0.75 * t + ph0))
-    w = sz * (1.0 - 0.16 * ph)
-    h = sz * (0.66 + 0.10 * ph)
-    amp = sz * 0.07 * (0.25 + 0.75 * mot)
-    for k in range(5):
-        fx = x + (k - 2) * w * 0.36
-        pts = []
-        for j in range(10):
-            s = j / 9
-            pts.append((fx + math.sin(t * 2.0 + k * 1.3 + s * 5 + ph0) * amp * s, y + s * sz * (1.05 - 0.2 * ph)))
-        c.line(pts, fill=A(col, 0.5 * a), width=max(2, sz * 0.035))
-    c.chord(x - w, y - h, x + w, y + h, 180, 360, fill=A(col, 0.42 * a), outline=A((225, 245, 255), 0.85 * a), width=2)
-    c.ellipse(x - w, y - h * 0.16, x + w, y + h * 0.16, fill=A(mix(col, (20, 60, 90), 0.35), 0.55 * a))
-    for i in range(dots):
-        ang = math.pi * (1.15 + 0.7 * (i + 0.5) / dots)
-        rr = (0.42 + 0.22 * ((i * 37) % 5) / 4)
-        dx, dy = math.cos(ang) * w * rr, math.sin(ang) * h * rr
-        if flash > 0.01:
-            c.circle(x + dx, y + dy, sz * 0.05 + sz * 0.09 * flash, fill=A(GOLD, 0.35 * flash * a))
-        bact(c, x + dx, y + dy, ang + 1.2, a, L=sz * 0.085, wd=max(3, sz * 0.045))
-
-
-def dashed_ellipse(c, cx, cy, rx, ry, col, a, width=2):
-    for k in range(0, 360, 10):
-        c.arc(cx - rx, cy - ry, cx + rx, cy + ry, k, k + 6, fill=A(col, a), width=width)
-
 
 _rp = random.Random(3)
 PART = [(_rp.uniform(0, W), _rp.uniform(0, H), _rp.uniform(4, 16), _rp.uniform(3, 9), _rp.uniform(1.2, 2.8),
@@ -222,6 +155,49 @@ PART = [(_rp.uniform(0, W), _rp.uniform(0, H), _rp.uniform(4, 16), _rp.uniform(3
 def particles(c, t):
     for (x, y, vx, vy, r, a) in PART:
         c.circle((x + vx * t) % W, (y + vy * t) % H, r, fill=A((190, 220, 235), a))
+
+
+PYR, PYR_L, PYR_D = (178, 148, 92), (224, 198, 136), (92, 74, 44)
+SKY = (120, 190, 235)
+GREY = (170, 186, 204)
+MENLO = '/System/Library/Fonts/Menlo.ttc'
+
+
+def fossil(c, x, y, r, a=1.0, ph=0.0, lobes=9):
+    if a <= 0.01 or r <= 1:
+        return
+    pts = []
+    for k in range(72):
+        th = k * math.pi / 36
+        rr = r * (1 + 0.10 * math.cos(lobes * th + ph))
+        pts.append((x + rr * math.cos(th), y + 0.86 * rr * math.sin(th)))
+    c.poly(pts, fill=A(PYR, 0.88 * a))
+    c.line(pts + [pts[0]], fill=A(PYR_L, 0.9 * a), width=2)
+    if r > 20:
+        for k in range(lobes * 2):
+            th = k * math.pi / lobes + ph
+            c.line([(x + 0.42 * r * math.cos(th), y + 0.36 * r * math.sin(th)),
+                    (x + 0.88 * r * math.cos(th), y + 0.76 * r * math.sin(th))], fill=A(PYR_D, 0.45 * a), width=1.5)
+    c.ellipse(x - 0.36 * r, y - 0.31 * r, x + 0.36 * r, y + 0.31 * r, fill=A(PYR_L, 0.5 * a))
+
+
+def _ring(cx, cy, r, n, rot):
+    return [(cx + r * math.cos(rot + 2 * math.pi * k / n), cy + r * math.sin(rot + 2 * math.pi * k / n)) for k in range(n)]
+
+
+def sterol(c, x, y, r, col, a=1.0, width=2.5):
+    """Four fused rings (three six-membered, one five-membered), centred on x, y."""
+    if a <= 0.01:
+        return
+    q = math.sqrt(3) * r
+    rings = [_ring(0, 0, r, 6, math.pi / 6), _ring(q, 0, r, 6, math.pi / 6), _ring(1.5 * q, -1.5 * r, r, 6, math.pi / 6),
+             _ring(1.5 * q + 0.93 * q, -1.5 * r - 0.12 * r, 0.86 * r, 5, math.pi)]
+    xs = [p[0] for rg in rings for p in rg]
+    ys = [p[1] for rg in rings for p in rg]
+    ox, oy = x - (min(xs) + max(xs)) / 2, y - (min(ys) + max(ys)) / 2
+    for rg in rings:
+        pts = [(px + ox, py + oy) for px, py in rg]
+        c.line(pts + [pts[0]], fill=A(col, a), width=width)
 
 
 # ---------- the mass of cells ----------
@@ -239,17 +215,12 @@ for row in range(-4, 5):
 _mx = max(b['d'] for b in BLOB)
 for b in BLOB:
     b['d'] /= _mx
-    b['frag'] = 1 if (b['x'] < -300 and b['y'] > 20) else (2 if (b['x'] > 300 and b['y'] < -20) else 0)
-F1 = [b for b in BLOB if b['frag'] == 1]
-F2 = [b for b in BLOB if b['frag'] == 2]
-F1C = (sum(b['x'] for b in F1) / len(F1), sum(b['y'] for b in F1) / len(F1))
-F2C = (sum(b['x'] for b in F2) / len(F2), sum(b['y'] for b in F2) / len(F2))
+_rf = random.Random(17)
+FEEDERS = [(k * 2 * math.pi / 30 + _rf.uniform(-0.06, 0.06), _rf.uniform(28, 70), _rf.uniform(0, 6.28)) for k in range(30)]
 
 
-def blob(c, t, grow=1.0, a=1.0, skip_frag=False, cx=BCX, cy=BCY, scale=1.0):
+def blob(c, t, grow=1.0, a=1.0, cx=BCX, cy=BCY, scale=1.0):
     for b in BLOB:
-        if skip_frag and b['frag']:
-            continue
         vis = clamp((grow * 1.15 - b['d']) / 0.15)
         if vis <= 0:
             continue
@@ -266,11 +237,9 @@ def heading(c, title, sub, a, back=0):
         c.text(112, 152, sub, REG, 30, MUTED, a, 'lm')
 
 
-def chip(c, a=1.0, back=False):
-    if back:
-        c.rrect(1484, 72, 1812, 120, 24, fill=A((4, 10, 20), 0.88 * a))
-    c.rrect(1484, 72, 1812, 120, 24, fill=A((244, 114, 48), 0.14 * a), outline=A(ORANGE, 0.9 * a), width=2)
-    c.text(1648, 97, 'CONJECTURE  ·  UNTESTED', DEMI, 22, ORANGE, a, 'mm')
+def chip(c, a=1.0, label='CONJECTURE  ·  UNTESTED', col=ORANGE):
+    c.rrect(1484, 72, 1812, 120, 24, fill=A(col, 0.14 * a), outline=A(col, 0.9 * a), width=2)
+    c.text(1648, 97, label, DEMI, 22, col, a, 'mm')
 
 
 HEAD = []
@@ -280,7 +249,7 @@ HEAD = []
 def sc_title(c, t, s, cs, es):
     blob(c, t, 1.0, 0.09)
     c.text(960, 430, 'The Great Tumor', HEAVY, 132, INK, ramp(t, cs[0] - 0.5, 0.9))
-    c.text(960, 560, 'A conjecture about how bodies began', MED, 48, (200, 214, 228), ramp(t, cs[1] - 0.2, 0.7))
+    c.text(960, 560, 'A conjecture about the first body made of many cells', MED, 48, (200, 214, 228), ramp(t, cs[1] - 0.2, 0.7))
     a = ramp(t, cs[2] - 0.1, 0.6)
     c.rrect(826, 636, 1094, 696, 30, fill=A((244, 114, 48), 0.16 * a), outline=A(ORANGE, a), width=2)
     c.text(960, 667, 'UNTESTED', DEMI, 30, ORANGE, a)
@@ -319,171 +288,167 @@ def sc_premise(c, t, s, cs, es):
     c.text(cx, 812, 'new material: inherited bacteria, mother to offspring', MED, 32, GOLD, a3)
 
 
-def sc_tumor(c, t, s, cs, es):
-    heading(c, '1 · A body with no plan', None, ramp(t, cs[1] - 0.1, 0.6))
-    g = 0.10 + 0.90 * ramp(t, cs[2] - 0.3, es[4] - cs[2] - 0.6)
+
+def sc_claim(c, t, s, cs, es):
+    heading(c, 'The claim', 'the first body made of many cells', ramp(t, cs[0], 0.6))
+    g = 0.10 + 0.90 * ramp(t, cs[1] - 0.3, es[2] - cs[1] - 1.0)
     blob(c, t, g, ramp(t, s['t0'], 1.0))
-    a = ramp(t, cs[3] - 0.1, 0.7)
-    c.text(960, 742, 'the Great Tumor', DEMI, 58, PINK, a)
-    c.text(960, 800, 'undifferentiated  ·  not photosynthetic', REG, 32, MUTED, ramp(t, cs[4], 0.7))
+    fa = ramp(t, cs[2] + 0.8, 1.4)
+    for i, (ang, off, ph) in enumerate(FEEDERS):
+        rx, ry = BA + off, BB + off
+        x = BCX + rx * math.cos(ang) + 6 * math.sin(t * 1.3 + ph)
+        y = BCY + ry * math.sin(ang) + 6 * math.cos(t * 1.1 + ph)
+        bact(c, x, y, ang + 1.4 + 0.3 * math.sin(t + ph), fa * clamp(ramp(t, cs[2] + 0.8 + i * 0.03, 0.6)))
+    c.text(960, 762, 'no specialised parts  ·  not living on light', REG, 34, MUTED, ramp(t, cs[1] + 2.4, 0.7))
+    c.text(960, 812, 'food for the bacteria around it  ·  never diversified', REG, 34, GOLD, ramp(t, cs[2] + 1.0, 0.7))
+    c.text(960, 232, 'the Great Tumor', DEMI, 58, PINK, ramp(t, cs[3] - 0.1, 0.7))
 
 
-FRONDS = [(250, 190, 20, 0.3), (300, 250, 24, 1.1), (356, 215, 22, 2.0), (410, 270, 25, 2.9), (470, 200, 21, 3.7),
-          (528, 240, 23, 4.4), (585, 180, 19, 5.2)]
+FOSSILS = [(430, 400, 104, 0.3, 9), (690, 470, 74, 1.4, 8), (900, 370, 60, 2.2, 7), (1090, 480, 84, 0.9, 9),
+           (1300, 390, 66, 3.0, 8), (1180, 322, 38, 4.1, 7)]
+_rl = random.Random(29)
+LAMS = [(_rl.uniform(240, 1300), _rl.uniform(250, 815), _rl.uniform(60, 260), _rl.uniform(0.05, 0.14)) for _ in range(46)]
 
 
-def fronds(c, t, g, a=1.0):
-    for (x, L, wd, ph) in FRONDS:
-        blade(c, x, floor_y(x) + 6, L * g, wd, 22 * math.sin(t * 0.6 + ph), (222, 178, 156), 0.9 * a)
+def trail_pt(f):
+    return lerp(380, 1300, f), 690 + 38 * math.sin(f * 2 * math.pi * 1.5)
 
 
-def sc_breakoffs(c, t, s, cs, es):
-    heading(c, '2 · Two break-offs', None, ramp(t, cs[0], 0.6))
-    die = ramp(t, cs[4], es[4] - cs[4])
-    blob(c, t, 1.0, 1.0 - 0.93 * die, skip_frag=True)
-    if die > 0:
-        dashed_ellipse(c, BCX, BCY, BA + 14, BB + 22, MUTED, 0.7 * ramp(t, cs[5] - 0.2, 0.7))
-        c.text(BCX, BCY, 'no fossil identified', MED, 38, MUTED, ramp(t, cs[5], 0.7))
-    # bacteria arrive, fragments detach
-    arrive = ramp(t, cs[1], 2.0)
-    det = ramp(t, cs[1] + 1.9, es[1] - cs[1] - 1.5)
-    # fragment 1: down to the sea floor
-    m1 = ramp(t, cs[2] - 0.1, 2.3)
-    t1x, t1y = 415 - (BCX + F1C[0]), 800 - (BCY + F1C[1])
-    o1x, o1y = lerp(-40 * det, t1x, m1), lerp(46 * det, t1y, m1)
-    grow1 = ramp(t, cs[2] + 1.9, 1.8)
-    for i, b in enumerate(F1):
-        k = lerp(1.0, 0.72, det)
-        x = BCX + F1C[0] + (b['x'] - F1C[0]) * k + o1x + 3 * math.sin(t * 0.8 + b['ph'])
-        y = BCY + F1C[1] + (b['y'] - F1C[1]) * k + o1y + 3 * math.cos(t * 0.7 + b['ph'])
-        cell(c, x, y, b['r'] * lerp(1, 0.85, det), 1.0 - grow1)
-        if i % 2 == 0 and grow1 < 1:
-            f = clamp(arrive * 1.2 - (i % 5) * 0.05)
-            bx, by = lerp(-80 - i * 20, x + 14, ease(f)), lerp(H - 120 - i * 12, y - 10, ease(f))
-            bact(c, bx, by, t * 1.5 * (1 - f) + i, clamp(f * 5) * (1 - grow1))
-    fronds(c, t, grow1)
-    c.text(415, 598, 'sea floor', DEMI, 34, INK, ramp(t, cs[2] + 1.8, 0.7))
-    c.text(415, 640, 'absorbs its food', REG, 30, (222, 178, 156), ramp(t, cs[2] + 2.0, 0.7))
-    # fragment 2: up to shallow water
-    m2 = ramp(t, cs[3] - 0.1, 2.0)
-    t2x, t2y = 1570 - (BCX + F2C[0]), 215 - (BCY + F2C[1])
-    o2x, o2y = lerp(40 * det, t2x, m2), lerp(-46 * det, t2y, m2)
-    gin = ramp(t, cs[3] + 1.5, 1.4)
-    green = ramp(t, cs[3] + 2.9, 1.5)
-    c.poly([(1360, 0), (1780, 0), (1860, 400), (1280, 400)], fill=A((170, 230, 220), 0.05 * m2))
-    for i, b in enumerate(F2):
-        k = lerp(1.0, 0.72, det)
-        x = BCX + F2C[0] + (b['x'] - F2C[0]) * k + o2x + 3 * math.sin(t * 0.8 + b['ph'])
-        y = BCY + F2C[1] + (b['y'] - F2C[1]) * k + o2y + 3 * math.cos(t * 0.7 + b['ph'])
-        cell(c, x, y, b['r'] * lerp(1, 0.85, det), 1.0, mix(PINK, (120, 214, 150), green))
-        if i % 2 == 0:
-            f = clamp(arrive * 1.2 - (i % 5) * 0.05)
-            bx, by = lerp(W + 80 + i * 20, x - 14, ease(f)), lerp(60 + i * 12, y + 10, ease(f))
-            bact(c, bx, by, t * 1.5 * (1 - f) + i, clamp(f * 5))
-    if 0 < gin and green < 1:
-        gx, gy = lerp(W + 60, 1570, gin), lerp(40, 215, gin) + 40 * math.sin(gin * math.pi)
-        c.circle(gx, gy, 20 + 6 * math.sin(t * 4), fill=A(GREEN, 0.18 * (1 - green)))
-        bact(c, gx, gy, 0.5 + t * 0.8, 1 - green, col=GREEN, L=26, wd=13)
-    c.text(1570, 338, 'shallow water', DEMI, 34, INK, ramp(t, cs[3] + 1.2, 0.7))
-    c.text(1570, 380, 'becomes the algae', REG, 30, GREEN, ramp(t, cs[3] + 3.0, 0.7))
+def sc_gabon(c, t, s, cs, es):
+    heading(c, 'The candidate', 'Francevillian biota  ·  Gabon  ·  about 2.1 billion years old', ramp(t, cs[1] - 0.2, 0.6))
+    sa = ramp(t, cs[1] + 0.6, 1.0)
+    dim = ramp(t, cs[5] + 0.8, 2.0)
+    c.rrect(220, 230, 1480, 830, 30, fill=A((23, 27, 33), 0.96 * sa), outline=A((62, 76, 92), sa), width=2)
+    for (x, y, ln, al) in LAMS:
+        c.line([(x, y), (min(1460, x + ln), y)], fill=A((120, 134, 150), al * sa), width=1.5)
+    c.text(252, 262, 'black shale  ·  stylised drawing, not the specimens', REG, 24, MUTED, sa, 'lm')
+    c.text(1480, 206, 'El Albani et al. 2010, 2019  ·  Canfield et al. 2013', 0, 20, MUTED, ramp(t, cs[2], 0.8), 'rm', MENLO)
+    live = 1 - 0.72 * dim
+    for i, (x, y, r, ph, lobes) in enumerate(FOSSILS):
+        a = ramp(t, cs[2] + 0.3 + i * 0.35, 0.9)
+        fossil(c, x, y, r * (0.7 + 0.3 * a), a * live, ph, lobes)
+    ba = ramp(t, cs[2] + 3.6, 0.7) * live
+    c.line([(326, 532), (534, 532)], fill=A(INK, ba), width=3)
+    c.line([(326, 522), (326, 542)], fill=A(INK, ba), width=3)
+    c.line([(534, 522), (534, 542)], fill=A(INK, ba), width=3)
+    c.text(430, 562, '12 cm', DEMI, 26, INK, ba)
+    # trail
+    f = ramp(t, cs[4] + 0.4, es[4] - cs[4] - 1.6)
+    if f > 0:
+        n = max(2, int(80 * f))
+        pts = [trail_pt(f * k / n) for k in range(n + 1)]
+        c.line(pts, fill=A(PYR, 0.85 * live), width=8)
+        hx, hy = trail_pt(f)
+        for k, (ux, uy) in enumerate(HEX19[:7]):
+            cell(c, hx + ux * 19 + 1.5 * math.sin(t * 3 + k), hy + uy * 19 + 1.5 * math.cos(t * 2.6 + k), 11, live)
+    c.text(840, 782, 'trail of a moving mass of cells  ·  up to 17 cm', REG, 28, PYR_L, ramp(t, cs[4] + 2.2, 0.7) * live)
+    # oxygen gauge
+    ga = ramp(t, cs[3] + 2.6, 0.8)
+    lvl = 0.84 - 0.72 * ramp(t, cs[5] + 0.2, es[5] - cs[5] + 0.2)
+    c.rrect(1572, 300, 1642, 760, 22, fill=A((255, 255, 255), 0.04 * ga), outline=A((120, 150, 180), 0.8 * ga), width=2)
+    yl = 754 - 448 * lvl
+    c.rrect(1578, yl, 1636, 754, 16, fill=A(SKY, 0.75 * ga))
+    c.text(1607, 268, 'oxygen', DEMI, 30, SKY, ga)
+    c.text(850, 598, 'gone from the record', DEMI, 46, INK, ramp(t, cs[5] + 1.4, 0.9))
 
 
-_ra = random.Random(21)
-ANIMALS = [(260 + i * 200 + _ra.uniform(-30, 30), _ra.uniform(470, 760), _ra.uniform(40, 58), _ra.uniform(0, 6.28), i % 2 == 0)
-           for i in range(8)]
-
-
-def sc_red(c, t, s, cs, es):
-    HEAD.append(('3 · The red algae', None, ramp(t, cs[0], 0.6), 520))
-    g = ramp(t, cs[0] - 0.2, 1.6)
-    redlight(c, 0, W, 60, 900, 0.9 * ramp(t, cs[1], 2.0), 0)
-    canopy(c, t, g)
-    c.text(960, 300, 'toxic red algae', DEMI, 36, (255, 150, 140), ramp(t, cs[0] + 0.8, 0.7))
-    fate = ramp(t, cs[1] + 3.4, 1.6)
-    for i, (x, y, sz, ph, survives) in enumerate(ANIMALS):
-        yy = y + 14 * math.sin(t * 0.9 + ph)
-        if survives:
-            jelly(c, x, yy, sz, t, 1.0, ramp(t, s['t0'] + 0.2, 0.8), ph0=ph)
-            if fate > 0:
-                c.circle(x, yy + sz * 0.2, sz * 1.5, outline=A(GOLD, 0.8 * fate), width=2)
-                c.text(x, yy + sz * 2.1, 'adapted', MED, 26, GOLD, fate)
-        else:
-            jelly(c, x, yy + 60 * fate, sz, t, 1.0 - fate, (1 - 0.85 * fate) * ramp(t, s['t0'] + 0.2, 0.8), ph0=ph)
-            c.text(x, yy + 60 * fate + sz * 2.1, 'extinct', MED, 26, MUTED, fate)
-
-
-def sc_sleep(c, t, s, cs, es):
-    HEAD.append(('Sleep', 'one claimed adaptation', ramp(t, cs[0], 0.6), 400))
-    inten = 0.45 + 0.55 * ramp(t, cs[1], 1.6)
-    redlight(c, 640, 1280, 60, 900, inten * 1.3, 180)
-    canopy(c, t, 1.0)
-    still = ramp(t, cs[1] + 2.6, 2.4)
-    flash = clamp(ramp(t, cs[1] + 0.9, 0.5) - ramp(t, cs[1] + 4.6, 1.0)) * (0.6 + 0.4 * math.sin(t * 9))
-    y = 520 + 18 * math.sin(t * 0.8) * (1 - still) + 150 * still
-    if flash > 0.01:
-        for k in range(3):
-            rr = ((t * 0.9 + k / 3) % 1.0)
-            c.circle(960, y - 30, 60 + rr * 170, outline=A(GOLD, 0.5 * (1 - rr) * clamp(flash * 1.5)), width=2)
-    jelly(c, 960, y, 150, t, 1.0 - still, 1.0, dots=7, flash=flash)
-    c.text(1400, 470, 'inherited bacteria', DEMI, 34, GOLD, ramp(t, cs[1] + 0.6, 0.7), 'lm')
-    c.text(1400, 514, 'sense the red light', REG, 30, GOLD, ramp(t, cs[1] + 0.6, 0.7), 'lm')
-    c.text(1400, 640, 'the animal stops moving', DEMI, 34, INK, ramp(t, cs[1] + 3.0, 0.7), 'lm')
-    c.text(1400, 684, 'and sinks', REG, 30, INK, ramp(t, cs[1] + 3.0, 0.7), 'lm')
-
-
-PANELS = [(380, 'with its bacteria', True), (960, 'germ-free', False), (1540, 'bacteria restored', True)]
+def sc_landing(c, t, s, cs, es):
+    heading(c, 'How the predictions land', 'the conjecture beside the Gabon record', ramp(t, cs[0], 0.6))
+    rows = [(228, 130, cs[1], 'Many cells, not living on light', cs[1], 'colonies of cells; trails of a mass moving to food',
+             'AGREES', GREEN, None, None),
+            (380, 130, cs[2], 'A gathering of separate cells', cs[2], "the team's own comparison is a slime mould",
+             'AGREES, AS A COMPARISON', GREEN, None, None),
+            (532, 170, cs[3], 'No specialised parts', cs[3], 'arsenic held in specialised compartments',
+             'LEANS AGAINST', ORANGE, cs[4], "the author's reading: the work of bacteria living in the body"),
+            (724, 130, cs[5], 'Cells with a nucleus', cs[6], 'still debated as fossils; the claim rests on the team that found them',
+             'OPEN', GREY, None, None)]
+    for (y, hgt, t0, claim, t1, rec, verdict, col, t2, extra) in rows:
+        a = ramp(t, t0 - 0.1, 0.7)
+        if a <= 0.01:
+            continue
+        c.rrect(200, y, 1720, y + hgt, 22, fill=A((255, 255, 255), 0.045 * a), outline=A((120, 150, 180), 0.5 * a), width=2)
+        c.rrect(200, y, 212, y + hgt, 6, fill=A(col, a))
+        c.text(250, y + 44, claim, DEMI, 38, INK, a, 'lm')
+        c.text(250, y + 92, rec, REG, 28, MUTED, ramp(t, t1 + 0.5, 0.7), 'lm')
+        if extra:
+            c.text(250, y + 134, extra, MED, 28, GOLD, ramp(t, t2, 0.7), 'lm')
+        va = ramp(t, t0 + 1.6, 0.6)
+        wd = 64 + len(verdict) * 15.5
+        c.rrect(1690 - wd, y + 22, 1690, y + 68, 23, fill=A(col, 0.16 * va), outline=A(col, va), width=2)
+        c.text(1690 - wd / 2, y + 45, verdict, DEMI, 24, col, va)
+    c.text(960, 886, 'El Albani et al. 2010, 2019  ·  El Khoury et al. 2025', 0, 20, MUTED, ramp(t, cs[1], 0.8), 'mm', MENLO)
 
 
 def sc_test(c, t, s, cs, es):
-    heading(c, 'The test', 'a colour-blind box jellyfish under red algal light', ramp(t, cs[0], 0.6))
-    appear = [ramp(t, cs[1] - 0.1, 0.8), ramp(t, cs[2] - 0.1, 0.8), ramp(t, cs[2] + 2.6, 0.8)]
-    # hypothetical outcomes: still (1) or moving (0) per panel
-    A3 = ramp(t, cs[3] + 0.2, 0.9) - ramp(t, es[3] + 0.1, 0.5)          # survives pattern: 1 0 1
-    half = (cs[4] + es[4]) / 2
-    B1 = ramp(t, cs[4] + 0.1, 0.6) - ramp(t, half - 0.15, 0.4)          # nothing happens: 0 0 0
-    B2 = ramp(t, half + 0.25, 0.6)                                      # happens without bacteria: 1 1 1
-    stills = [clamp(A3 + B2), clamp(B2), clamp(A3 + B2)]
-    in4 = ramp(t, cs[4] + 0.1, 0.6)
-    shown = clamp(A3 + in4)
-    for i, (px, label, hasb) in enumerate(PANELS):
-        a = appear[i]
-        if a <= 0.01:
-            continue
-        c.rrect(px - 250, 240, px + 250, 800, 26, fill=A((255, 255, 255), 0.035 * a), outline=A((120, 150, 180), 0.55 * a), width=2)
-        redlight(c, px - 150, px + 150, 262, 720, 1.2 * a, 70)
-        for (x, L, wd, shade, ph) in CANOPY:
-            if px - 215 < x < px + 215:
-                blade(c, x, 250, L * 0.42, wd * 0.7, 12 * math.sin(t * 0.7 + ph), mix((150, 30, 34), (222, 64, 50), shade), 0.92 * a, up=False)
-        st = stills[i]
-        jelly(c, px, 520 + 10 * math.sin(t * 0.8 + i) * (1 - st) + 70 * st, 82, t, 1.0 - st, a, dots=6 if hasb else 0, ph0=i * 1.7)
-        c.text(px, 206, label, DEMI, 34, GOLD if hasb else INK, a)
-        word = 'goes still' if st > 0.5 else 'keeps moving'
-        c.text(px, 756, word, DEMI, 32, INK, a * shown)
-        c.text(px, 756, '?', DEMI, 40, MUTED, a * (1 - shown))
-    c.rrect(700, 832, 1220, 898, 33, fill=A(GREEN, 0.14 * clamp(A3)), outline=A(GREEN, clamp(A3)), width=2)
-    c.text(960, 865, 'the claim survives', DEMI, 34, GREEN, clamp(A3))
-    fa = in4
-    c.rrect(730, 832, 1190, 898, 33, fill=A(RED, 0.14 * fa), outline=A(RED, fa), width=2)
-    c.text(960, 865, 'the claim fails', DEMI, 34, (255, 120, 108), fa)
+    heading(c, 'The test', 'early sterols in the Gabon fossil beds', ramp(t, cs[0], 0.6))
+    a1 = ramp(t, cs[1] - 0.1, 0.8)
+    sterol(c, 400, 370, 46, SKY, a1, 4)
+    c.text(400, 500, 'sterols', DEMI, 42, INK, a1)
+    c.text(400, 548, 'in the membranes of cells with a nucleus', REG, 28, MUTED, ramp(t, cs[1] + 1.0, 0.7))
+    c.text(400, 588, 'traces can survive in rock', REG, 28, MUTED, ramp(t, cs[1] + 4.0, 0.7))
+    a2 = ramp(t, cs[2] - 0.1, 0.8)
+    c.line([(190, 730), (610, 730)], fill=A(MUTED, a2), width=3)
+    for (x, top, bot, col) in [(190, 'Gabon beds', '2.1 billion', PYR_L), (610, 'oldest found', '1.64 billion', SKY)]:
+        c.circle(x, 730, 9, fill=A(col, a2))
+        c.text(x, 690, top, DEMI, 26, col, a2)
+        c.text(x, 770, bot, REG, 26, INK, a2)
+    c.text(400, 706, '450 million years', REG, 24, MUTED, a2)
+    c.text(400, 822, 'Brocks et al. 2023', 0, 20, MUTED, a2, 'mm', MENLO)
+    # rock column
+    a3 = ramp(t, cs[3] - 0.2, 0.8)
+    SV = ramp(t, cs[4] + 0.2, 0.8) - ramp(t, es[4] + 0.1, 0.5)
+    FL = ramp(t, cs[5] + 0.1, 0.6) - ramp(t, cs[6] - 0.1, 0.5)
+    BC = ramp(t, cs[6] + 0.2, 0.7)
+    shown = ramp(t, cs[4] + 0.2, 0.8)
+    mol = clamp(SV + BC)
+    c.text(1300, 208, 'Gabon fossil beds  ·  no search reported', DEMI, 28, INK, a3)
+    for i in range(6):
+        y0 = 240 + 95 * i
+        yc = y0 + 47
+        fos = i % 2 == 0
+        c.rrect(900, y0 + 2, 1700, y0 + 93, 10, fill=A((24, 28, 34) if fos else (46, 50, 56), 0.96 * a3),
+                outline=A((70, 84, 100), 0.8 * a3), width=1.5)
+        if fos:
+            for k, fx in enumerate((960, 1040, 1120)):
+                fossil(c, fx, yc, 26, a3, i + k, 7)
+        else:
+            c.text(930, yc, 'no fossils', REG, 24, MUTED, a3, 'lm')
+        c.text(1440, yc, '?', DEMI, 40, MUTED, a3 * (1 - shown))
+        for k in range(5 if fos else 1):
+            sterol(c, 1260 + 90 * k, yc, 13, SKY, a3 * mol, 2)
+        if fos:
+            c.text(1440, yc, 'none', DEMI, 30, (255, 120, 108), a3 * clamp(FL))
+        for k in range(2 if fos else 1):
+            bact(c, 1305 + 180 * k, yc + 24, 0.4 + k + 0.3 * math.sin(t * 2 + i + k), a3 * BC, L=20, wd=9)
+    sv = clamp(SV)
+    c.rrect(1040, 832, 1560, 898, 33, fill=A(GREEN, 0.14 * sv), outline=A(GREEN, sv), width=2)
+    c.text(1300, 865, 'the candidate survives', DEMI, 34, GREEN, sv)
+    fl = clamp(FL)
+    c.rrect(1020, 832, 1580, 898, 33, fill=A(RED, 0.14 * fl), outline=A(RED, fl), width=2)
+    c.text(1300, 865, 'the candidate is in trouble', DEMI, 34, (255, 120, 108), fl)
+    c.rrect(960, 832, 1640, 898, 33, fill=A(GOLD, 0.12 * BC), outline=A(GOLD, BC), width=2)
+    c.text(1300, 865, 'not conclusive: some bacteria make them too', DEMI, 30, GOLD, BC)
 
 
 def sc_honest(c, t, s, cs, es):
     blob(c, t, 1.0, 0.07)
     c.text(960, 210, 'None of this has been tested', HEAVY, 76, INK, ramp(t, cs[0] - 0.2, 0.7))
     rows = [(cs[1], 'An objection is printed beside every claim', None, None),
-            (cs[2], 'Red algae in the fossil record: about 1.6 billion years', 'the story has to start earlier, with no fossil to anchor it', 'Bengtson et al. 2017'),
-            (cs[3], 'Many-celled life is thought to have arisen many times', 'not once', 'Rokas 2008')]
+            (cs[2], 'Falling oxygen already explains why they vanished', 'the conjecture is not needed for that',
+             'Canfield et al. 2013 · Kipp et al. 2017'),
+            (cs[3], 'Next many-celled fossils of cells with a nucleus: 450 million years younger',
+             'the record between has not shown this lineage', 'Miao et al. 2024')]
     y = 370
     for (t0, main, sub, src) in rows:
         a = ramp(t, t0 - 0.1, 0.7)
         hgt = 150 if sub else 104
-        c.rrect(260, y, 1660, y + hgt, 22, fill=A((255, 255, 255), 0.045 * a), outline=A((120, 150, 180), 0.5 * a), width=2)
-        c.rrect(260, y, 272, y + hgt, 6, fill=A(ORANGE, a))
-        c.text(316, y + (50 if sub else hgt / 2), main, DEMI, 38, INK, a, 'lm')
+        c.rrect(200, y, 1720, y + hgt, 22, fill=A((255, 255, 255), 0.045 * a), outline=A((120, 150, 180), 0.5 * a), width=2)
+        c.rrect(200, y, 212, y + hgt, 6, fill=A(ORANGE, a))
+        c.text(256, y + (50 if sub else hgt / 2), main, DEMI, 36, INK, a, 'lm')
         if sub:
-            c.text(316, y + 104, sub, REG, 30, MUTED, a, 'lm')
+            c.text(256, y + 104, sub, REG, 30, MUTED, a, 'lm')
         if src:
-            c.text(1620, y + 104, src, 0, 22, MUTED, a, 'rm', '/System/Library/Fonts/Menlo.ttc')
+            c.text(1680, y + 104, src, 0, 22, MUTED, a, 'rm', MENLO)
         y += hgt + 26
 
 
@@ -493,11 +458,12 @@ def sc_call(c, t, s, cs, es):
     c.text(960, 500, 'github.com/rdleonhard/great-tumor', DEMI, 54, GOLD, ramp(t, cs[1] - 0.6, 0.8))
     c.text(960, 610, 'The Great Tumor  ·  a conjecture, neither proven nor disproven', MED, 34, (200, 214, 228), ramp(t, cs[1], 0.8))
     c.text(960, 690, 'Robert Donald Leonhard, J.D., LL.M.', REG, 32, MUTED, ramp(t, cs[1] + 0.4, 0.8))
-    c.text(960, 1010, 'Narration: synthetic voice  ·  Animation built with Claude (Anthropic)', REG, 22, (110, 128, 146), ramp(t, cs[1] + 0.8, 0.8))
+    c.text(960, 890, 'Narration: synthetic voice  ·  Animation built with Claude (Anthropic)', REG, 22, (110, 128, 146), ramp(t, cs[1] + 0.8, 0.8))
 
 
-SCENE_FN = dict(title=(sc_title, False), premise=(sc_premise, False), tumor=(sc_tumor, True), breakoffs=(sc_breakoffs, True),
-                red=(sc_red, True), sleep=(sc_sleep, True), test=(sc_test, False), honest=(sc_honest, False), call=(sc_call, False))
+SCENE_FN = dict(title=(sc_title, False), premise=(sc_premise, False), claim=(sc_claim, True), gabon=(sc_gabon, False),
+                landing=(sc_landing, False), test=(sc_test, False), honest=(sc_honest, False), call=(sc_call, False))
+CHIP = dict(gabon=('PUBLISHED RESEARCH', SKY), landing=("CLAUDE'S READING", GREY))
 
 
 def wrap(d, s, f, maxw):
@@ -540,7 +506,7 @@ def frame(t):
     for (ti, su, a_, bk) in HEAD:
         heading(c, ti, su, a_, bk)
     if sc['name'] not in ('title',):
-        chip(c, ramp(t, sc['t0'], 0.5), back=sc['name'] in ('red', 'sleep'))
+        chip(c, ramp(t, sc['t0'], 0.5), *CHIP.get(sc['name'], ()))
     out = im.reduce(S)
     d = ImageDraw.Draw(out, 'RGBA')
     for (x, y, s_, idx, size, col, a, anchor, path) in c.texts:

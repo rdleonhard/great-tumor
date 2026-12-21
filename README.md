@@ -76,7 +76,7 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 the-great-tumor.md             the paper: each claim, the pushback, and the author's response
 README.md                      this page
 CITATION.cff                   citation metadata
-media/explainer-script.md      narration script for the explainer video (first cut, being revised)
+media/explainer-script.md      narration script for the explainer video (second cut, on the Gabon fossils)
 media/explainer/               the files that build the video
 ```
 
