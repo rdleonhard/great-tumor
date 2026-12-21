@@ -10,7 +10,24 @@
 
 > **How each section is laid out.** My view comes first. Then pushback from Claude, Anthropic's AI model, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
 
-> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They now have a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread), and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 7, as consequences and not as part of the claim.
+> **About the pushback.** I ask Claude, Anthropic's AI model, to give rigorous pushback so that I have to defend my conjectures scientifically. The pushback is Claude's. It is not my view, and printing it does not mean I accept it or the standard explanations it relies on.
+
+> **A change of scope, same day.** The first posting of this paper ran on into my claims about red algae and sleep. I have taken those out. They now have a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread), and they remain on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md). This paper now does one job: state the basic claim, name its candidate in the rock record, and say what chemical evidence would bear on it. The two lineages I derive from the first one are kept, in section 7, as consequences and not as part of the claim. Later the same day I gave two more stages papers of their own: the prokaryotic response, in [The Great Flourishing](https://github.com/rdleonhard/great-flourishing), and the two derived lineages, in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees).
+
+---
+
+## Where this sits
+
+I set out the history of complex life as a sequence of six stages. This paper is stage 3.
+
+| Stage | What happens | Where it is argued |
+|---|---|---|
+| 1 | Prokaryotes | Background to all of these papers |
+| 2 | Eukaryotes: single cells that can evolve on their own | [The Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) |
+| **3** | **The first multicellular eukaryote** | **This paper** |
+| 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
+| 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
+| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
 
 ---
 
@@ -30,7 +47,7 @@ That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, 
 
 **That first lineage did not diversify.** It persisted as an undifferentiated aggregate until it went extinct.
 
-**It was a major new food source for prokaryotes.**
+**It was a major new food source for prokaryotes.** This stage has a paper of its own, [The Great Flourishing](https://github.com/rdleonhard/great-flourishing).
 
 ### Claude's pushback
 
@@ -89,7 +106,7 @@ This is a better candidate than the one in the first posting, and the fit with t
 | A eukaryote, and the first multicellular one | The discoverers say eukaryote (2025b) and say it is debated (2025a). Older than the oldest accepted eukaryote fossils by about 300 million years (2014) | **Open.** This is the hardest point |
 | Did not diversify | Lobate, elongated, rod-shaped and disc-shaped forms in one basin (2014). No descendants identified | **Mixed.** Several forms, and no sign of anything further |
 | Went extinct | Gone after oxygen fell (Canfield 2013; Kipp 2017). "A failed experiment or a prelude", uncertain (2019) | **Agrees with the record.** An ordinary cause is available. The author's own hypothesis for the ending, consumption by red algae, is noted in section 7; the oldest probable red algae are some 450 million years younger than these beds |
-| A major food source for prokaryotes | The fossils exist because sulfate-reducing microbes consumed their organic matter and left pyrite in its place (2025a) | **Agrees, weakly.** Every carcass is eaten. The claim needs the stronger test in section 5 |
+| A major food source for prokaryotes | The fossils exist because sulfate-reducing microbes consumed their organic matter and left pyrite in its place (2025a) | **Agrees, weakly.** Every carcass is eaten. The claim needs the stronger test set out in The Great Flourishing |
 
 Five rows agree, two of them only weakly or with an ordinary explanation available. One leans against, one is mixed and one is open. The open row decides the most.
 
@@ -118,7 +135,7 @@ Five rows agree, two of them only weakly or with an ordinary explanation availab
 
 **Test 2†. No new forms through the section.** If the lineage did not diversify, the forms at the top of the fossil-bearing interval should be the forms at the bottom. *Counts against it:* forms that appear partway up and are absent below, in beds where preservation is equally good.
 
-**Test 3. The prokaryotic response.** *Prediction, from my claims register:* prokaryotic gene families for degrading eukaryotic extracellular material and exudates expanded when this lineage became abundant. With the candidate named, the date to look for is about 2.1 billion years ago.
+**Test 3. The prokaryotic response.** Moved, with its prediction from my claims register, to [The Great Flourishing](https://github.com/rdleonhard/great-flourishing), where it is the main test.
 
 ### Claude's pushback
 
@@ -182,13 +199,11 @@ The difficulty is that the fern's arsenic works against something eating it. A p
 
 ## 7. What follows if the claim holds
 
-*These are consequences I draw from the claim. They are not argued here.*
+*These are consequences I draw from the claim. They are not argued here. The first is argued in a paper of its own.*
 
 ### Leonhard's view
 
-**Two derived lineages arose from the first, each founded by a prokaryotic consortium that colonised a fragment of the aggregate.** One was benthic, lived in deeper water and fed by osmotrophy. One lived in shallow water and acquired a cyanobacterial endosymbiont, giving rise to the algae.
-
-*Candidate fossils for the benthic lineage†:* the decimetre-scale blades of the 1,560-million-year-old Gaoyuzhuang Formation ([Zhu et al. 2016](https://doi.org/10.1038/ncomms11500)). *Counts against it so far:* the authors judge those fossils most likely photosynthetic, while allowing an osmotrophic alternative.
+**Two derived lineages arose from the first, each founded by a prokaryotic consortium that colonised a fragment of the aggregate.** They are set out, with their candidate fossils, in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees).
 
 **Coral reefs occupy the sites where this first lineage was most abundant.** *What I lack:* any evidence yet.
 
@@ -226,8 +241,8 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | Great Tumor | That lineage at its greatest extent |
 | GO (Gabon organism) | The organism of the Francevillian biota, as in section 3. The question of this paper is whether OG = GO |
 | Red Dread | The period in which red algae were a universal pressure, including the extinction of the first lineage noted in section 7; set out in the companion paper of that name |
-| Great Flourishing | The prokaryotic response in section 5, test 3 |
-| Jelly Trees | The benthic osmotrophic lineage in section 7 |
+| Great Flourishing | The prokaryotic response to the first lineage; set out in the companion paper of that name |
+| Jelly Trees | The benthic osmotrophic lineage derived from the first; set out in The Jelly Trees and the Algae |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |
 

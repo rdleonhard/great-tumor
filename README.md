@@ -6,9 +6,27 @@ Robert Donald Leonhard, J.D., LL.M.
 
 [![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](the-great-tumor.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](the-great-tumor.md)
-[![Companion: the Ghostwriter conjecture](https://img.shields.io/badge/companion-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
+[![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
+[![Stage 4: The Great Flourishing](https://img.shields.io/badge/stage%204-The%20Great%20Flourishing-8a8f98)](https://github.com/rdleonhard/great-flourishing)
+[![Stage 5: The Jelly Trees and the Algae](https://img.shields.io/badge/stage%205-The%20Jelly%20Trees-8a8f98)](https://github.com/rdleonhard/jelly-trees)
+[![Stage 6: The Red Dread](https://img.shields.io/badge/stage%206-The%20Red%20Dread-8a8f98)](https://github.com/rdleonhard/red-dread)
 
 > **This is a conjecture. It has not been tested, and its author cannot test it.** It is neither proven nor disproven. It is published with the objections to it printed beside each claim.
+
+> **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
+
+## Where this sits
+
+Leonhard sets out the history of complex life as a sequence of six stages. This repository is stage 3.
+
+| Stage | What happens | Where it is argued |
+|---|---|---|
+| 1 | Prokaryotes | Background to all of these papers |
+| 2 | Eukaryotes: single cells that can evolve on their own | [The Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) |
+| **3** | **The first multicellular eukaryote** | **The Great Tumor (here)** |
+| 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
+| 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
+| 6 | Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage | [The Red Dread](https://github.com/rdleonhard/red-dread) |
 
 ## The conjecture in plain words
 
@@ -31,6 +49,7 @@ Leonhard calls it the Great Tumor.
 - **It does not say any of this has been established.** The fossils were found and described by others. Reading them as the first multicellular eukaryote is the conjecture.
 - **It does not stand alone.** It depends on the Ghostwriter conjecture. The dependence runs one way: if this history is wrong, the Ghostwriter conjecture is untouched.
 - **It no longer covers red algae or sleep.** Those claims were in the first posting and have been moved to a paper of their own, [The Red Dread](https://github.com/rdleonhard/red-dread). They remain on the record in the [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
+- **It no longer covers what came after.** The prokaryotic response is in [The Great Flourishing](https://github.com/rdleonhard/great-flourishing), and the two lineages that broke off are in [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees).
 
 ## How the predictions land
 
@@ -53,11 +72,11 @@ Claude's reading of the claim against the published Francevillian record, offere
 
 **2. No new forms through the section.** If the lineage did not diversify, the forms at the top of the fossil-bearing interval should be the forms at the bottom. This can be read off collections that already exist.
 
-**3. The prokaryotic response.** Gene families that prokaryotes use to degrade eukaryotic material should have expanded about 2.1 billion years ago. This needs only public genomes, though dating at that depth is very uncertain.
+**3. The prokaryotic response.** Gene families that prokaryotes use to degrade eukaryotic material should have expanded about 2.1 billion years ago. This test now has a paper of its own, [The Great Flourishing](https://github.com/rdleonhard/great-flourishing).
 
 **4 to 6. The arsenic.** The discoverers report arsenic stored in compartments in these bodies and read it as detoxification. Leonhard reads it as an early weapon, made by bacteria living in the body and aimed at rival colonies, in a lineage that was crowded but had no predator. If so, the arsenic should sit toward the margins and the sides facing neighbours, crowded specimens should carry more of it, and the fossils should show no marks of being eaten. The paper sets out what the public record shows about when he first raised the idea.
 
-None of the first three yet separates this conjecture from the standard reading of these fossils, as an early experiment in multicellularity ended by falling oxygen. That gap is stated in the paper and is open.
+Claude's pushback, in short: none of the first three yet separates this conjecture from the standard reading of these fossils, as an early experiment in multicellularity ended by falling oxygen. The author does not accept the standard reading. He holds that the lineage outlived Gabon and that its trace has not been found yet.
 
 ## How the paper is laid out
 
