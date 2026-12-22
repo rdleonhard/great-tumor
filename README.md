@@ -6,6 +6,7 @@ Robert Donald Leonhard, J.D., LL.M.
 
 [![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](the-great-tumor.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](the-great-tumor.md)
+[![Watch the explainer](https://img.shields.io/badge/video-watch%20the%20explainer-d6336c)](https://youtu.be/FKRZtY5Lf4Y)
 [![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
 [![Stage 4: The Great Flourishing](https://img.shields.io/badge/stage%204-The%20Great%20Flourishing-8a8f98)](https://github.com/rdleonhard/great-flourishing)
 [![Stage 5: The Jelly Trees and the Algae](https://img.shields.io/badge/stage%205-The%20Jelly%20Trees-8a8f98)](https://github.com/rdleonhard/jelly-trees)
@@ -13,6 +14,12 @@ Robert Donald Leonhard, J.D., LL.M.
 [![Stage 7: After the Red Dread](https://img.shields.io/badge/stage%207-After%20the%20Red%20Dread-8a8f98)](https://github.com/rdleonhard/after-the-red-dread)
 
 > **This is a conjecture. It has not been tested, and its author cannot test it.** It is neither proven nor disproven. It is published with the objections to it printed beside each claim.
+
+## The explainer video
+
+[![The Great Tumor explainer video on YouTube](https://img.youtube.com/vi/FKRZtY5Lf4Y/hqdefault.jpg)](https://youtu.be/FKRZtY5Lf4Y)
+
+**[Watch the explainer on YouTube](https://youtu.be/FKRZtY5Lf4Y).** A short film on the conjecture and the Gabon fossils. It says that the conjecture is untested, and it shows Claude's pushback beside the author's view. The narration script is in [media/explainer-script.md](media/explainer-script.md), and the files that build the video are in [media/explainer](media/explainer/).
 
 > **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
 
@@ -98,7 +105,7 @@ the-great-tumor.md             the paper: each claim, the pushback, and the auth
 README.md                      this page
 CITATION.cff                   citation metadata
 media/explainer-script.md      narration script for the explainer video (second cut, on the Gabon fossils)
-media/explainer/               the files that build the video
+media/explainer/               the files that build the video (on YouTube: https://youtu.be/FKRZtY5Lf4Y)
 ```
 
 The premise is argued in a separate repository: [rdleonhard/ghostwriter-conjecture](https://github.com/rdleonhard/ghostwriter-conjecture).
