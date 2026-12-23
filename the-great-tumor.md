@@ -32,6 +32,26 @@ I set out the history of complex life as a sequence of seven stages. This paper 
 
 ---
 
+## Contents
+
+| | |
+| --- | --- |
+| **1** | [The premise this rests on](#1-the-premise-this-rests-on) |
+| **2** | [The claim](#2-the-claim) |
+| **3** | [The candidate in the rock record](#3-the-candidate-in-the-rock-record) |
+| **4** | [How the predictions land](#4-how-the-predictions-land) |
+| **5** | [The chemical signals](#5-the-chemical-signals) |
+| **6** | [The arsenic: a store, or an early weapon](#6-the-arsenic-a-store-or-an-early-weapon) |
+| **7** | [What follows if the claim holds](#7-what-follows-if-the-claim-holds) |
+| **8** | [What would count against the whole](#8-what-would-count-against-the-whole) |
+| | [My shorthand](#my-shorthand) |
+| | [Stated from general knowledge, not yet sourced](#stated-from-general-knowledge-not-yet-sourced) |
+| | [References](#references) |
+
+Each numbered section is laid out the same way: my view, then what has been published that bears on it, then Claude's pushback, then my response.
+
+---
+
 ## 1. The premise this rests on
 
 A multicellular eukaryote cannot originate a major adaptation on its own. Heritable novelty in multicellular eukaryotes is supplied by prokaryotes that are transmitted vertically with the host germline. I call the prokaryote that does this the editor.
