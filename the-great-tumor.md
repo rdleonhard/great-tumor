@@ -68,6 +68,14 @@ That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, 
 
 **That first lineage did not diversify.** It persisted as an undifferentiated aggregate until it went extinct.
 
+**Added 23 December 2026, in the author's words. How it lasted, and what became of it.** Asked whether a mesh that costs its own cells would not simply fall apart, he answered in two messages the same day. First: "The Great Tumor did get dissolved, precisely because it can't adapt. It was a fluke. A sitting duck. It probably did have things break off it all the time, with many becoming free species of yukes. But then it became the substrate for all complex life, due in no small part to its inherent harmlessness and low variance, a good thing for your food source, with tons of energy, thanks to the mitochondria." And on whether it could have lasted to the present unaided: "I don't think so because it likely would've [run] out of food source, and then have been unable to adapt. That's why it was like farmed by Pros."
+
+Later, clarifying: "I think the lineage itself did persist, was farmed, fought over, defended, cut up, stored, then grown. It was like this massive food source, a big taste treat for all the world's Pros to have abundant, easy food."
+
+*Claude's note on how the two fit, offered for the author's correction.* Read together, the statements say that the mesh left to itself sheds cells and comes apart, and that what persisted was the stock the prokaryotes kept: cut up, stored and regrown by them. On that reading "did not diversify" and "persisted until it went extinct" both stand, and the persistence is the farmers' doing and not the mesh's. Three things here are new to this paper: that free-living eukaryotes descend from cells that broke off it, that it was farmed, and that it was propagated by being cut and regrown. None has a test attached yet. The standard term for the second is a cultivation mutualism, and a living example is cited in [section 1 of the conjecture paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md).
+
+*In passing.* The author remarks that a stage like this, a defenceless body that goes nowhere unless something farms it, could be a candidate for the Great Filter. He regards that as a digression and leaves it there.
+
 **It was a major new food source for prokaryotes.** This stage has a paper of its own, [The Great Flourishing](https://github.com/rdleonhard/great-flourishing).
 
 ### Claude's pushback
@@ -183,6 +191,8 @@ None of the three separates this conjecture from the standard reading of these f
 **Stingers aimed at rival colonies matter because they show the first lineage was crowded but not devoured.** Its problem was its neighbours.
 
 **It was not devoured, and it had no natural predator.** A eukaryotic cell is a large cell. It would have to be broken down.
+
+**Added 23 December 2026, in the author's words. Why it had no predator.** "The Great Tumor was likely farmed and had no natural predators, due in part to the novelty of it, and the cells being too large to swallow. Something could probably break it down, but it would also have specialists feeding off its waste, and so having incentive to fight off predators wanting to poach the cells." So the claim is not that nothing could attack it. It is that nothing was yet adapted to, and that those living on its waste had reason to keep others off.
 
 **Added later on 20 December 2026, after reading the record below.** My earlier entry spoke of waste, not arsenic. If the arsenic was not waste, I assume it was waste at one point and later became more potent.
 

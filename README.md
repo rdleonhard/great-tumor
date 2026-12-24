@@ -23,6 +23,8 @@ Robert Donald Leonhard, J.D., LL.M.
 
 > **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
 
+> **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
+
 ## Where this sits
 
 Leonhard sets out the history of complex life as a sequence of seven stages. This repository is stage 3.
@@ -48,6 +50,8 @@ If that is right, the first multicellular eukaryote should have been a body with
 - **and which was a major new food source for prokaryotes.**
 
 Leonhard calls it the Great Tumor.
+
+*Added 23 December 2026.* On his account the mesh left to itself sheds cells and comes apart, and it lasted because prokaryotes farmed it: defended it, cut it up, stored it and regrew it. It had no predator because it was new, its cells were too large to swallow, and those feeding on its waste had reason to keep others off. His words are in [section 2 of the paper](the-great-tumor.md).
 
 **The candidate.** His main candidate in the rock record is the Francevillian biota of Gabon, about 2.1 billion years old: centimetre-sized colonial organisms found in black shale, some of which left trails that their discoverers compare to the migrating slug of a slime mould, an aggregate of amoeboid cells moving toward food. Whether these structures are fossils, and whether they are eukaryotes, is disputed.
 
